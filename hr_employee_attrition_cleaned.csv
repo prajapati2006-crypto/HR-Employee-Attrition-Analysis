@@ -1,0 +1,1001 @@
+EmployeeID,Age,BusinessTravel,Department,DistanceFromHome,Education,EnvironmentSatisfaction,JobRole,JobSatisfaction,MaritalStatus,MonthlyIncome,OverTime,WorkLifeBalance,YearsAtCompany,YearsInCurrentRole,YearsSinceLastPromotion,TrainingTimesLastYear,Attrition,AgeGroup,TenureGroup,IncomeGroup,Attrition_Numeric
+1001,58,Travel_Rarely,Sales,3,4,1,Research Scientist,3,Single,11670,No,4,22,13,4,2,No,50-60,10+ Years,10000-14999,0
+1002,48,Non-Travel,Research & Development,28,5,3,Manager,4,Divorced,14106,Yes,4,20,14,15,4,No,40-49,10+ Years,10000-14999,0
+1003,34,Travel_Rarely,Sales,16,2,1,Laboratory Technician,1,Married,13934,Yes,3,11,2,13,4,No,30-39,10+ Years,10000-14999,0
+1004,27,Travel_Rarely,Research & Development,24,1,1,Manufacturing Director,1,Married,9869,No,1,1,0,1,1,No,20-29,0-2 Years,5000-9999,0
+1005,40,Travel_Rarely,Research & Development,27,3,2,Human Resources,3,Divorced,4956,No,1,12,16,2,3,No,40-49,10+ Years,Below 5000,0
+1006,58,Travel_Rarely,Research & Development,26,5,1,Sales Executive,3,Divorced,12766,No,2,3,2,2,0,No,50-60,3-5 Years,10000-14999,0
+1007,38,Travel_Rarely,Sales,25,2,4,Research Scientist,2,Single,12086,No,2,19,13,13,6,No,30-39,10+ Years,10000-14999,0
+1008,42,Travel_Frequently,Sales,12,4,2,Human Resources,3,Married,12435,Yes,3,13,2,11,0,No,40-49,10+ Years,10000-14999,0
+1009,30,Non-Travel,Research & Development,11,2,4,Manufacturing Director,2,Married,18412,No,1,29,12,10,0,No,30-39,10+ Years,15000+,0
+1010,30,Travel_Rarely,Sales,5,5,1,Manager,4,Single,12255,No,1,28,14,4,5,No,30-39,10+ Years,10000-14999,0
+1011,43,Travel_Frequently,Sales,25,5,4,Sales Executive,3,Divorced,11638,Yes,2,7,17,13,6,Yes,40-49,6-10 Years,10000-14999,1
+1012,55,Non-Travel,Sales,18,2,3,Human Resources,1,Single,9756,No,2,11,13,4,2,No,50-60,10+ Years,5000-9999,0
+1013,59,Travel_Frequently,Human Resources,19,4,1,Sales Executive,1,Divorced,13856,No,3,40,2,5,3,Yes,50-60,10+ Years,10000-14999,1
+1014,43,Travel_Rarely,Research & Development,23,2,3,Research Scientist,3,Single,17764,No,1,37,18,4,6,No,40-49,10+ Years,15000+,0
+1015,22,Travel_Rarely,Research & Development,23,5,4,Manufacturing Director,2,Divorced,5602,Yes,4,25,7,11,0,No,20-29,10+ Years,5000-9999,0
+1016,41,Travel_Rarely,Sales,6,5,3,Manager,1,Single,7062,No,2,1,3,5,6,No,40-49,0-2 Years,5000-9999,0
+1017,21,Travel_Rarely,Research & Development,22,3,1,Manufacturing Director,2,Divorced,13877,No,3,39,3,7,2,No,20-29,10+ Years,10000-14999,0
+1018,43,Travel_Frequently,Research & Development,18,3,3,Sales Executive,3,Divorced,9244,No,1,13,18,14,4,No,40-49,10+ Years,5000-9999,0
+1019,49,Non-Travel,Research & Development,26,1,4,Human Resources,3,Divorced,8372,No,1,5,10,1,1,No,40-49,3-5 Years,5000-9999,0
+1020,57,Non-Travel,Sales,6,5,4,Research Scientist,1,Divorced,9105,Yes,2,39,0,3,3,No,50-60,10+ Years,5000-9999,0
+1021,21,Travel_Rarely,Sales,4,3,4,Research Scientist,3,Divorced,14229,Yes,3,30,7,12,3,No,20-29,10+ Years,10000-14999,0
+1022,40,Travel_Rarely,Sales,12,2,1,Manufacturing Director,4,Married,18956,No,4,16,14,15,5,No,40-49,10+ Years,15000+,0
+1023,52,Non-Travel,Research & Development,19,4,4,Human Resources,4,Divorced,9705,Yes,2,24,0,5,4,No,50-60,10+ Years,5000-9999,0
+1024,31,Travel_Frequently,Research & Development,29,2,1,Human Resources,1,Married,15894,No,3,31,6,11,3,No,30-39,10+ Years,15000+,0
+1025,41,Travel_Rarely,Sales,27,4,3,Sales Executive,4,Divorced,14280,No,1,11,10,4,5,No,40-49,10+ Years,10000-14999,0
+1026,44,Non-Travel,Sales,29,3,4,Manufacturing Director,2,Married,2614,No,4,12,13,0,5,No,40-49,10+ Years,Below 5000,0
+1027,46,Travel_Frequently,Sales,2,1,3,Manufacturing Director,1,Married,6050,No,3,18,15,8,5,No,40-49,10+ Years,5000-9999,0
+1028,47,Travel_Rarely,Human Resources,17,2,2,Laboratory Technician,1,Single,18709,No,4,24,13,2,3,No,40-49,10+ Years,15000+,0
+1029,35,Travel_Rarely,Sales,11,2,3,Manufacturing Director,2,Divorced,17722,Yes,3,30,11,1,3,No,30-39,10+ Years,15000+,0
+1030,34,Travel_Rarely,Research & Development,11,2,2,Research Scientist,4,Single,17210,No,3,36,16,8,3,No,30-39,10+ Years,15000+,0
+1031,22,Travel_Rarely,Research & Development,21,4,3,Sales Executive,4,Single,18742,No,3,24,13,6,2,No,20-29,10+ Years,15000+,0
+1032,56,Travel_Rarely,Research & Development,16,3,1,Human Resources,4,Divorced,5777,No,3,15,9,4,5,Yes,50-60,10+ Years,5000-9999,1
+1033,26,Travel_Frequently,Sales,2,2,3,Manufacturing Director,1,Single,7906,Yes,4,37,13,11,2,No,20-29,10+ Years,5000-9999,0
+1034,40,Travel_Rarely,Sales,2,2,1,Sales Executive,1,Divorced,3721,No,2,22,17,5,1,No,40-49,10+ Years,Below 5000,0
+1035,28,Travel_Rarely,Research & Development,23,1,1,Manufacturing Director,4,Single,19733,Yes,4,13,8,11,3,No,20-29,10+ Years,15000+,0
+1036,58,Travel_Rarely,Research & Development,8,1,4,Human Resources,3,Divorced,5896,Yes,3,5,16,10,6,No,50-60,3-5 Years,5000-9999,0
+1037,37,Travel_Rarely,Research & Development,13,3,1,Manager,4,Divorced,8941,Yes,4,24,5,15,4,No,30-39,10+ Years,5000-9999,0
+1038,23,Non-Travel,Research & Development,10,3,2,Human Resources,2,Divorced,15464,No,4,22,7,3,0,No,20-29,10+ Years,15000+,0
+1039,44,Travel_Rarely,Sales,8,5,4,Human Resources,1,Married,7246,Yes,4,11,12,0,1,No,40-49,10+ Years,5000-9999,0
+1040,33,Travel_Rarely,Human Resources,4,1,4,Human Resources,2,Single,10384,Yes,3,12,17,3,6,No,30-39,10+ Years,10000-14999,0
+1041,28,Travel_Frequently,Research & Development,15,5,3,Manufacturing Director,2,Married,17369,Yes,4,35,4,8,0,No,20-29,10+ Years,15000+,0
+1042,45,Travel_Rarely,Sales,1,4,1,Laboratory Technician,1,Single,18475,Yes,1,38,5,0,0,Yes,40-49,10+ Years,15000+,1
+1043,21,Travel_Rarely,Human Resources,11,5,1,Human Resources,3,Single,15644,No,3,33,18,9,3,No,20-29,10+ Years,15000+,0
+1044,39,Travel_Rarely,Research & Development,7,2,2,Research Scientist,4,Single,13108,Yes,4,5,3,2,4,No,30-39,3-5 Years,10000-14999,0
+1045,47,Travel_Rarely,Research & Development,17,5,3,Research Scientist,2,Married,10128,Yes,1,37,6,14,0,Yes,40-49,10+ Years,10000-14999,1
+1046,26,Travel_Rarely,Research & Development,27,3,3,Sales Executive,1,Single,19459,No,4,39,3,14,5,No,20-29,10+ Years,15000+,0
+1047,27,Travel_Rarely,Research & Development,20,4,4,Laboratory Technician,2,Married,10168,No,2,7,10,4,6,No,20-29,6-10 Years,10000-14999,0
+1048,54,Travel_Rarely,Research & Development,24,2,4,Sales Executive,4,Divorced,8861,No,4,7,11,6,0,No,50-60,6-10 Years,5000-9999,0
+1049,33,Non-Travel,Sales,18,5,4,Research Scientist,3,Single,10990,No,4,39,13,8,1,No,30-39,10+ Years,10000-14999,0
+1050,36,Travel_Rarely,Research & Development,22,4,2,Research Scientist,3,Single,15750,Yes,2,32,12,5,4,Yes,30-39,10+ Years,15000+,1
+1051,55,Travel_Rarely,Human Resources,29,4,2,Manager,3,Divorced,18988,No,3,33,9,2,4,No,50-60,10+ Years,15000+,0
+1052,59,Travel_Rarely,Sales,22,2,4,Human Resources,1,Divorced,4979,Yes,2,14,17,12,0,No,50-60,10+ Years,Below 5000,0
+1053,23,Travel_Rarely,Research & Development,12,5,3,Research Scientist,1,Single,9065,No,3,35,15,6,4,No,20-29,10+ Years,5000-9999,0
+1054,21,Travel_Frequently,Research & Development,9,4,2,Manufacturing Director,3,Divorced,6916,No,2,34,4,14,1,No,20-29,10+ Years,5000-9999,0
+1055,25,Travel_Rarely,Research & Development,5,4,3,Manufacturing Director,4,Married,2597,Yes,4,21,7,13,6,Yes,20-29,10+ Years,Below 5000,1
+1056,23,Non-Travel,Research & Development,10,1,3,Sales Executive,4,Married,7622,No,4,22,13,3,1,No,20-29,10+ Years,5000-9999,0
+1057,48,Travel_Rarely,Human Resources,4,4,1,Sales Executive,1,Single,14164,No,3,39,4,2,1,No,40-49,10+ Years,10000-14999,0
+1058,37,Travel_Rarely,Sales,5,1,4,Human Resources,3,Married,3699,No,3,21,7,13,5,No,30-39,10+ Years,Below 5000,0
+1059,45,Travel_Rarely,Sales,28,5,1,Human Resources,4,Married,19100,No,1,4,5,6,3,No,40-49,3-5 Years,15000+,0
+1060,53,Non-Travel,Sales,28,5,4,Manager,4,Single,15429,No,1,30,15,10,0,No,50-60,10+ Years,15000+,0
+1061,29,Travel_Rarely,Research & Development,10,5,4,Laboratory Technician,4,Divorced,15796,Yes,4,12,3,10,6,No,20-29,10+ Years,15000+,0
+1062,55,Travel_Rarely,Research & Development,11,3,3,Sales Executive,1,Single,6086,Yes,4,27,11,6,4,No,50-60,10+ Years,5000-9999,0
+1063,33,Travel_Rarely,Sales,21,5,4,Human Resources,3,Married,2665,No,1,19,10,3,1,No,30-39,10+ Years,Below 5000,0
+1064,50,Travel_Frequently,Research & Development,24,4,3,Sales Executive,2,Single,16605,No,1,32,2,11,0,No,50-60,10+ Years,15000+,0
+1065,34,Travel_Rarely,Research & Development,10,2,3,Human Resources,3,Single,19463,No,3,15,11,6,6,No,30-39,10+ Years,15000+,0
+1066,27,Travel_Frequently,Research & Development,28,1,4,Research Scientist,3,Married,10419,No,2,28,4,10,6,Yes,20-29,10+ Years,10000-14999,1
+1067,33,Travel_Rarely,Human Resources,8,3,3,Sales Executive,1,Married,17184,No,3,22,5,13,0,Yes,30-39,10+ Years,15000+,1
+1068,42,Travel_Rarely,Sales,2,5,3,Research Scientist,4,Single,3069,No,1,23,18,1,3,No,40-49,10+ Years,Below 5000,0
+1069,59,Travel_Rarely,Research & Development,23,5,3,Sales Executive,4,Married,7263,No,4,33,17,0,5,No,50-60,10+ Years,5000-9999,0
+1070,40,Travel_Rarely,Research & Development,8,2,2,Laboratory Technician,1,Married,18109,No,1,6,15,11,4,No,40-49,6-10 Years,15000+,0
+1071,35,Travel_Rarely,Research & Development,16,2,3,Manager,1,Married,9951,No,4,37,10,14,5,No,30-39,10+ Years,5000-9999,0
+1072,37,Travel_Rarely,Research & Development,27,3,2,Manufacturing Director,1,Married,14919,No,4,36,4,15,6,No,30-39,10+ Years,10000-14999,0
+1073,43,Travel_Frequently,Research & Development,22,1,2,Manufacturing Director,1,Married,3363,No,4,3,8,1,4,No,40-49,3-5 Years,Below 5000,0
+1074,45,Travel_Rarely,Research & Development,5,5,3,Manufacturing Director,1,Married,6508,Yes,4,33,2,3,6,Yes,40-49,10+ Years,5000-9999,1
+1075,44,Travel_Rarely,Sales,27,3,3,Research Scientist,2,Divorced,3755,No,2,21,7,7,1,Yes,40-49,10+ Years,Below 5000,1
+1076,60,Travel_Rarely,Research & Development,25,4,2,Human Resources,3,Single,2519,No,1,4,5,2,1,No,50-60,3-5 Years,Below 5000,0
+1077,48,Travel_Rarely,Human Resources,29,4,2,Manufacturing Director,3,Married,13736,No,3,22,3,14,0,No,40-49,10+ Years,10000-14999,0
+1078,34,Travel_Rarely,Human Resources,3,3,3,Laboratory Technician,3,Single,12514,No,4,14,11,9,4,No,30-39,10+ Years,10000-14999,0
+1079,20,Travel_Rarely,Sales,12,5,3,Manufacturing Director,4,Divorced,16688,No,4,30,11,14,4,Yes,20-29,10+ Years,15000+,1
+1080,44,Travel_Rarely,Sales,13,3,4,Sales Executive,2,Married,9233,Yes,3,8,15,5,6,Yes,40-49,6-10 Years,5000-9999,1
+1081,26,Travel_Frequently,Sales,13,5,2,Research Scientist,3,Single,3102,No,3,24,9,5,5,No,20-29,10+ Years,Below 5000,0
+1082,28,Non-Travel,Research & Development,10,2,2,Sales Executive,4,Married,2597,No,4,24,13,12,1,No,20-29,10+ Years,Below 5000,0
+1083,43,Travel_Rarely,Research & Development,4,3,4,Sales Executive,2,Married,15947,No,3,20,12,8,2,No,40-49,10+ Years,15000+,0
+1084,20,Travel_Rarely,Sales,9,5,2,Sales Executive,2,Married,14241,Yes,3,8,8,8,0,No,20-29,6-10 Years,10000-14999,0
+1085,27,Travel_Rarely,Research & Development,22,3,1,Manager,4,Married,7781,No,2,37,6,3,4,No,20-29,10+ Years,5000-9999,0
+1086,43,Travel_Rarely,Research & Development,24,3,2,Manager,2,Married,12797,No,3,21,11,8,3,No,40-49,10+ Years,10000-14999,0
+1087,30,Travel_Rarely,Research & Development,23,5,4,Human Resources,4,Married,8256,No,1,22,4,14,3,No,30-39,10+ Years,5000-9999,0
+1088,36,Travel_Rarely,Research & Development,27,5,1,Research Scientist,3,Married,12380,No,1,3,17,14,2,No,30-39,3-5 Years,10000-14999,0
+1089,27,Travel_Frequently,Research & Development,2,1,3,Laboratory Technician,4,Divorced,10780,No,1,28,3,12,1,No,20-29,10+ Years,10000-14999,0
+1090,54,Travel_Frequently,Research & Development,19,3,4,Laboratory Technician,2,Divorced,8554,No,4,14,1,15,1,No,50-60,10+ Years,5000-9999,0
+1091,54,Travel_Rarely,Sales,1,4,4,Laboratory Technician,3,Married,14664,No,1,0,2,5,1,No,50-60,0-2 Years,10000-14999,0
+1092,52,Travel_Rarely,Research & Development,25,3,3,Sales Executive,3,Married,11599,No,2,29,11,15,5,No,50-60,10+ Years,10000-14999,0
+1093,24,Travel_Rarely,Research & Development,29,3,4,Manager,1,Divorced,17511,Yes,1,28,2,15,6,No,20-29,10+ Years,15000+,0
+1094,58,Travel_Frequently,Research & Development,7,5,2,Research Scientist,1,Divorced,6846,No,4,19,3,1,3,No,50-60,10+ Years,5000-9999,0
+1095,60,Travel_Rarely,Research & Development,17,3,3,Sales Executive,2,Divorced,8605,No,2,32,5,9,1,No,50-60,10+ Years,5000-9999,0
+1096,47,Travel_Rarely,Research & Development,3,3,4,Manager,4,Married,12251,No,1,40,11,13,3,No,40-49,10+ Years,10000-14999,0
+1097,26,Travel_Frequently,Sales,20,4,3,Manager,4,Single,18043,No,2,35,18,10,2,No,20-29,10+ Years,15000+,0
+1098,28,Travel_Rarely,Research & Development,20,5,3,Manufacturing Director,2,Single,14764,Yes,2,21,9,5,0,Yes,20-29,10+ Years,10000-14999,1
+1099,27,Travel_Frequently,Sales,21,3,3,Manufacturing Director,3,Single,4986,Yes,4,12,0,1,6,No,20-29,10+ Years,Below 5000,0
+1100,31,Travel_Rarely,Sales,3,2,1,Research Scientist,2,Single,2400,No,4,6,16,7,5,No,30-39,6-10 Years,Below 5000,0
+1101,53,Travel_Rarely,Research & Development,3,1,4,Research Scientist,2,Married,12416,Yes,2,7,15,3,4,Yes,50-60,6-10 Years,10000-14999,1
+1102,52,Travel_Rarely,Human Resources,17,4,1,Research Scientist,3,Single,5412,No,1,27,8,4,2,No,50-60,10+ Years,5000-9999,0
+1103,42,Travel_Frequently,Sales,7,3,4,Sales Executive,4,Divorced,18440,No,4,8,8,7,6,No,40-49,6-10 Years,15000+,0
+1104,43,Travel_Frequently,Research & Development,27,2,2,Human Resources,2,Divorced,3875,No,2,24,8,13,3,No,40-49,10+ Years,Below 5000,0
+1105,56,Travel_Frequently,Research & Development,26,3,2,Research Scientist,4,Single,6298,Yes,3,15,11,10,2,Yes,50-60,10+ Years,5000-9999,1
+1106,54,Travel_Rarely,Sales,14,3,2,Manufacturing Director,2,Divorced,5768,Yes,3,9,8,7,4,Yes,50-60,6-10 Years,5000-9999,1
+1107,59,Travel_Frequently,Research & Development,17,5,4,Human Resources,3,Married,7752,No,4,10,14,11,6,No,50-60,6-10 Years,5000-9999,0
+1108,41,Travel_Rarely,Research & Development,18,5,3,Sales Executive,3,Single,14489,No,1,30,1,13,5,No,40-49,10+ Years,10000-14999,0
+1109,46,Travel_Rarely,Research & Development,13,5,3,Human Resources,1,Single,3353,No,3,11,10,11,0,No,40-49,10+ Years,Below 5000,0
+1110,54,Travel_Frequently,Sales,20,2,1,Laboratory Technician,3,Married,8597,No,3,30,10,15,4,No,50-60,10+ Years,5000-9999,0
+1111,20,Travel_Rarely,Research & Development,29,3,1,Human Resources,1,Divorced,16691,No,3,13,7,5,6,No,20-29,10+ Years,15000+,0
+1112,54,Travel_Rarely,Research & Development,20,1,2,Research Scientist,2,Married,6311,No,1,31,5,3,5,No,50-60,10+ Years,5000-9999,0
+1113,56,Travel_Rarely,Research & Development,21,4,1,Sales Executive,4,Married,17307,No,1,16,6,14,3,No,50-60,10+ Years,15000+,0
+1114,33,Travel_Rarely,Sales,27,5,4,Research Scientist,3,Divorced,12794,No,4,34,2,0,4,No,30-39,10+ Years,10000-14999,0
+1115,22,Travel_Rarely,Research & Development,18,5,4,Manufacturing Director,3,Married,4934,Yes,4,0,7,11,2,Yes,20-29,0-2 Years,Below 5000,1
+1116,20,Travel_Rarely,Sales,4,3,1,Laboratory Technician,3,Divorced,18406,Yes,3,28,17,6,1,No,20-29,10+ Years,15000+,0
+1117,24,Travel_Rarely,Research & Development,1,3,1,Manufacturing Director,2,Divorced,12394,No,1,3,16,7,2,No,20-29,3-5 Years,10000-14999,0
+1118,45,Travel_Frequently,Sales,18,2,1,Research Scientist,1,Married,19593,No,2,22,10,8,3,Yes,40-49,10+ Years,15000+,1
+1119,33,Travel_Frequently,Human Resources,1,2,1,Research Scientist,2,Divorced,10940,Yes,3,27,1,1,6,Yes,30-39,10+ Years,10000-14999,1
+1120,58,Travel_Rarely,Research & Development,26,5,2,Research Scientist,4,Married,19188,Yes,4,15,18,0,0,Yes,50-60,10+ Years,15000+,1
+1121,46,Travel_Rarely,Research & Development,26,3,2,Manager,2,Divorced,10325,No,1,11,6,3,4,Yes,40-49,10+ Years,10000-14999,1
+1122,28,Travel_Rarely,Sales,13,1,1,Laboratory Technician,4,Single,12629,Yes,4,20,17,12,6,No,20-29,10+ Years,10000-14999,0
+1123,34,Travel_Rarely,Research & Development,20,4,4,Research Scientist,3,Divorced,7141,No,4,16,7,4,0,No,30-39,10+ Years,5000-9999,0
+1124,34,Travel_Rarely,Research & Development,20,3,2,Research Scientist,4,Divorced,5671,No,1,39,13,9,3,No,30-39,10+ Years,5000-9999,0
+1125,45,Travel_Rarely,Human Resources,23,3,4,Manufacturing Director,4,Married,9292,No,3,12,6,11,4,No,40-49,10+ Years,5000-9999,0
+1126,32,Travel_Rarely,Research & Development,10,2,3,Manufacturing Director,1,Divorced,17438,No,1,31,3,0,5,No,30-39,10+ Years,15000+,0
+1127,51,Travel_Rarely,Research & Development,27,4,4,Research Scientist,4,Single,14231,No,3,36,16,4,5,No,50-60,10+ Years,10000-14999,0
+1128,58,Travel_Rarely,Research & Development,11,5,1,Sales Executive,4,Single,16511,No,4,14,4,5,6,No,50-60,10+ Years,15000+,0
+1129,51,Travel_Rarely,Research & Development,9,3,3,Manager,2,Divorced,13109,No,1,11,11,2,2,No,50-60,10+ Years,10000-14999,0
+1130,23,Non-Travel,Research & Development,9,5,2,Manufacturing Director,3,Divorced,10444,No,2,14,8,11,6,No,20-29,10+ Years,10000-14999,0
+1131,49,Travel_Frequently,Research & Development,5,3,2,Sales Executive,2,Single,17605,No,3,33,12,14,2,No,40-49,10+ Years,15000+,0
+1132,56,Travel_Rarely,Research & Development,26,5,3,Manager,2,Married,15026,Yes,2,5,17,6,3,No,50-60,3-5 Years,15000+,0
+1133,42,Travel_Frequently,Research & Development,1,4,4,Research Scientist,3,Single,11321,Yes,3,16,8,13,5,Yes,40-49,10+ Years,10000-14999,1
+1134,58,Travel_Rarely,Sales,17,2,2,Laboratory Technician,3,Single,7435,Yes,1,19,3,5,4,Yes,50-60,10+ Years,5000-9999,1
+1135,34,Travel_Frequently,Research & Development,22,4,1,Human Resources,4,Divorced,10493,Yes,2,8,7,3,5,No,30-39,6-10 Years,10000-14999,0
+1136,48,Travel_Frequently,Research & Development,2,1,3,Human Resources,4,Divorced,8691,No,1,4,0,2,2,No,40-49,3-5 Years,5000-9999,0
+1137,55,Travel_Rarely,Research & Development,24,2,1,Research Scientist,1,Single,4763,No,3,22,16,4,6,No,50-60,10+ Years,Below 5000,0
+1138,32,Travel_Rarely,Sales,13,4,3,Manufacturing Director,2,Married,5241,No,3,32,8,2,3,No,30-39,10+ Years,5000-9999,0
+1139,51,Travel_Rarely,Research & Development,9,1,2,Sales Executive,3,Single,5057,No,3,37,12,9,5,No,50-60,10+ Years,5000-9999,0
+1140,26,Travel_Rarely,Research & Development,29,3,4,Laboratory Technician,4,Single,18934,No,3,13,1,8,3,No,20-29,10+ Years,15000+,0
+1141,41,Travel_Rarely,Research & Development,4,3,3,Manager,3,Married,7574,No,4,16,12,8,5,No,40-49,10+ Years,5000-9999,0
+1142,47,Travel_Rarely,Sales,5,5,3,Research Scientist,4,Single,7411,No,3,18,8,5,6,No,40-49,10+ Years,5000-9999,0
+1143,21,Travel_Rarely,Research & Development,11,2,1,Laboratory Technician,1,Single,3587,Yes,2,32,5,12,0,No,20-29,10+ Years,Below 5000,0
+1144,25,Travel_Frequently,Research & Development,24,3,2,Laboratory Technician,1,Divorced,12014,Yes,3,0,0,10,6,No,20-29,0-2 Years,10000-14999,0
+1145,47,Non-Travel,Research & Development,19,2,1,Manufacturing Director,3,Married,7920,No,1,12,4,5,5,No,40-49,10+ Years,5000-9999,0
+1146,47,Travel_Rarely,Research & Development,21,3,2,Manager,1,Divorced,13688,No,4,26,2,11,2,No,40-49,10+ Years,10000-14999,0
+1147,39,Travel_Rarely,Research & Development,3,5,1,Laboratory Technician,3,Divorced,6409,Yes,2,5,3,13,6,No,30-39,3-5 Years,5000-9999,0
+1148,49,Travel_Rarely,Research & Development,12,4,3,Manufacturing Director,4,Married,7783,Yes,4,5,0,3,4,No,40-49,3-5 Years,5000-9999,0
+1149,30,Travel_Rarely,Sales,26,5,1,Sales Executive,2,Married,2712,No,4,32,13,3,2,No,30-39,10+ Years,Below 5000,0
+1150,47,Non-Travel,Research & Development,19,1,4,Manufacturing Director,1,Single,7406,Yes,4,29,8,1,2,No,40-49,10+ Years,5000-9999,0
+1151,44,Travel_Rarely,Research & Development,19,3,2,Sales Executive,4,Divorced,14041,No,1,34,3,9,2,No,40-49,10+ Years,10000-14999,0
+1152,58,Travel_Rarely,Sales,13,1,2,Sales Executive,2,Married,4433,No,4,22,17,3,3,No,50-60,10+ Years,Below 5000,0
+1153,52,Travel_Rarely,Sales,28,1,3,Laboratory Technician,2,Divorced,5301,No,4,9,13,7,1,No,50-60,6-10 Years,5000-9999,0
+1154,20,Travel_Rarely,Research & Development,7,2,2,Manufacturing Director,2,Divorced,18654,No,3,18,3,12,1,No,20-29,10+ Years,15000+,0
+1155,46,Travel_Frequently,Research & Development,15,3,4,Sales Executive,4,Married,13586,No,1,27,9,9,0,Yes,40-49,10+ Years,10000-14999,1
+1156,32,Travel_Frequently,Research & Development,23,1,1,Manager,4,Single,19463,No,2,22,2,1,2,No,30-39,10+ Years,15000+,0
+1157,60,Travel_Rarely,Research & Development,7,4,3,Laboratory Technician,3,Divorced,7322,No,2,3,6,8,1,No,50-60,3-5 Years,5000-9999,0
+1158,22,Travel_Rarely,Research & Development,26,1,4,Manufacturing Director,2,Married,15932,No,2,19,9,13,0,Yes,20-29,10+ Years,15000+,1
+1159,58,Travel_Rarely,Research & Development,8,4,2,Manufacturing Director,2,Single,7257,Yes,1,18,12,0,3,No,50-60,10+ Years,5000-9999,0
+1160,25,Non-Travel,Sales,5,2,2,Human Resources,2,Divorced,15733,No,2,26,3,12,2,No,20-29,10+ Years,15000+,0
+1161,27,Travel_Frequently,Research & Development,21,1,4,Manufacturing Director,3,Married,15368,No,1,33,17,1,4,Yes,20-29,10+ Years,15000+,1
+1162,46,Travel_Rarely,Research & Development,14,5,1,Laboratory Technician,2,Divorced,11777,No,3,3,10,14,3,No,40-49,3-5 Years,10000-14999,0
+1163,28,Travel_Rarely,Sales,4,2,1,Manager,4,Married,13249,No,3,37,3,15,0,No,20-29,10+ Years,10000-14999,0
+1164,56,Travel_Frequently,Sales,23,4,3,Manufacturing Director,2,Married,14881,No,1,6,13,1,3,No,50-60,6-10 Years,10000-14999,0
+1165,52,Travel_Rarely,Research & Development,10,2,2,Human Resources,1,Divorced,11587,Yes,2,6,17,10,4,No,50-60,6-10 Years,10000-14999,0
+1166,43,Non-Travel,Research & Development,20,1,4,Laboratory Technician,4,Divorced,10791,No,1,25,7,12,3,No,40-49,10+ Years,10000-14999,0
+1167,34,Travel_Rarely,Human Resources,15,3,1,Sales Executive,3,Married,10705,No,1,25,9,14,0,No,30-39,10+ Years,10000-14999,0
+1168,51,Travel_Rarely,Human Resources,18,3,3,Research Scientist,2,Single,11258,No,4,18,4,13,4,No,50-60,10+ Years,10000-14999,0
+1169,51,Travel_Rarely,Research & Development,20,4,2,Research Scientist,1,Divorced,9833,No,1,8,6,5,4,No,50-60,6-10 Years,5000-9999,0
+1170,43,Travel_Rarely,Research & Development,13,4,2,Sales Executive,3,Married,16245,Yes,4,19,11,14,3,No,40-49,10+ Years,15000+,0
+1171,60,Travel_Rarely,Research & Development,29,3,3,Manufacturing Director,3,Married,17754,No,3,15,2,13,4,Yes,50-60,10+ Years,15000+,1
+1172,31,Travel_Frequently,Research & Development,8,4,3,Research Scientist,4,Single,11280,Yes,4,16,3,15,6,No,30-39,10+ Years,10000-14999,0
+1173,58,Travel_Rarely,Sales,9,2,1,Research Scientist,3,Single,14577,No,1,21,9,6,3,No,50-60,10+ Years,10000-14999,0
+1174,21,Travel_Rarely,Research & Development,16,5,4,Sales Executive,3,Single,4514,No,3,12,3,12,2,No,20-29,10+ Years,Below 5000,0
+1175,22,Travel_Rarely,Research & Development,19,5,2,Manufacturing Director,3,Divorced,5969,Yes,4,11,14,14,4,No,20-29,10+ Years,5000-9999,0
+1176,56,Travel_Rarely,Research & Development,16,2,4,Manufacturing Director,3,Married,6566,No,1,9,9,14,3,No,50-60,6-10 Years,5000-9999,0
+1177,36,Travel_Rarely,Research & Development,7,5,2,Sales Executive,2,Married,4196,Yes,3,0,15,2,2,No,30-39,0-2 Years,Below 5000,0
+1178,21,Travel_Rarely,Research & Development,14,1,2,Manufacturing Director,2,Married,19173,Yes,4,31,14,10,4,No,20-29,10+ Years,15000+,0
+1179,21,Travel_Frequently,Sales,28,2,4,Manufacturing Director,2,Single,13345,No,1,29,18,8,2,No,20-29,10+ Years,10000-14999,0
+1180,47,Travel_Rarely,Research & Development,14,4,3,Laboratory Technician,2,Married,3309,No,1,7,18,4,5,No,40-49,6-10 Years,Below 5000,0
+1181,42,Travel_Rarely,Research & Development,25,2,1,Laboratory Technician,1,Divorced,2864,No,2,20,17,4,4,No,40-49,10+ Years,Below 5000,0
+1182,56,Travel_Rarely,Sales,27,3,2,Sales Executive,2,Single,14055,No,2,21,11,10,5,No,50-60,10+ Years,10000-14999,0
+1183,51,Travel_Frequently,Sales,4,4,3,Manager,3,Single,7389,No,4,17,15,11,0,No,50-60,10+ Years,5000-9999,0
+1184,52,Non-Travel,Research & Development,26,3,2,Research Scientist,2,Single,13716,No,4,1,0,3,0,Yes,50-60,0-2 Years,10000-14999,1
+1185,20,Travel_Frequently,Sales,15,4,1,Laboratory Technician,2,Single,13978,Yes,4,8,15,8,3,No,20-29,6-10 Years,10000-14999,0
+1186,38,Travel_Rarely,Research & Development,3,5,2,Research Scientist,4,Divorced,5003,Yes,1,2,1,7,1,Yes,30-39,0-2 Years,5000-9999,1
+1187,21,Travel_Rarely,Sales,5,2,1,Human Resources,3,Married,16174,No,4,25,14,11,5,Yes,20-29,10+ Years,15000+,1
+1188,45,Travel_Rarely,Human Resources,1,1,1,Sales Executive,2,Divorced,15772,No,1,20,6,3,5,No,40-49,10+ Years,15000+,0
+1189,51,Travel_Rarely,Sales,3,4,2,Manager,2,Married,19615,No,4,29,0,3,0,No,50-60,10+ Years,15000+,0
+1190,25,Travel_Rarely,Research & Development,15,4,2,Human Resources,2,Divorced,9959,No,1,27,4,15,5,No,20-29,10+ Years,5000-9999,0
+1191,51,Travel_Rarely,Research & Development,24,3,1,Human Resources,1,Single,13980,No,1,35,9,1,1,No,50-60,10+ Years,10000-14999,0
+1192,23,Travel_Rarely,Research & Development,27,5,3,Manufacturing Director,2,Single,8581,Yes,2,25,3,8,2,No,20-29,10+ Years,5000-9999,0
+1193,30,Travel_Rarely,Sales,8,3,4,Human Resources,4,Divorced,18805,Yes,3,33,13,2,2,No,30-39,10+ Years,15000+,0
+1194,36,Travel_Frequently,Research & Development,29,3,1,Sales Executive,3,Divorced,11965,No,1,7,12,3,1,No,30-39,6-10 Years,10000-14999,0
+1195,57,Travel_Rarely,Research & Development,4,5,2,Laboratory Technician,3,Married,13760,No,4,9,0,13,5,No,50-60,6-10 Years,10000-14999,0
+1196,43,Travel_Rarely,Research & Development,2,1,2,Sales Executive,2,Divorced,16922,No,2,13,15,6,5,No,40-49,10+ Years,15000+,0
+1197,24,Travel_Frequently,Sales,29,3,3,Laboratory Technician,2,Divorced,2946,Yes,4,39,8,9,5,No,20-29,10+ Years,Below 5000,0
+1198,53,Travel_Rarely,Sales,24,3,4,Human Resources,2,Married,3564,No,4,14,15,7,6,No,50-60,10+ Years,Below 5000,0
+1199,25,Travel_Frequently,Research & Development,24,4,1,Human Resources,3,Married,9332,Yes,1,16,18,7,3,Yes,20-29,10+ Years,5000-9999,1
+1200,41,Travel_Rarely,Research & Development,10,5,1,Manager,3,Married,6944,Yes,1,17,14,15,4,No,40-49,10+ Years,5000-9999,0
+1201,30,Travel_Rarely,Research & Development,4,2,4,Laboratory Technician,1,Divorced,18057,No,3,31,13,3,1,No,30-39,10+ Years,15000+,0
+1202,35,Travel_Frequently,Research & Development,3,1,1,Human Resources,4,Married,15877,Yes,1,37,9,14,1,No,30-39,10+ Years,15000+,0
+1203,52,Travel_Frequently,Research & Development,2,1,4,Manufacturing Director,1,Single,12139,No,1,22,11,6,6,No,50-60,10+ Years,10000-14999,0
+1204,28,Travel_Frequently,Sales,25,5,2,Research Scientist,4,Single,3308,Yes,3,22,0,9,1,No,20-29,10+ Years,Below 5000,0
+1205,25,Travel_Rarely,Research & Development,17,4,4,Manager,1,Single,18770,No,4,34,16,0,1,No,20-29,10+ Years,15000+,0
+1206,35,Travel_Rarely,Sales,23,4,1,Sales Executive,3,Divorced,5258,No,3,38,8,15,6,No,30-39,10+ Years,5000-9999,0
+1207,48,Travel_Rarely,Research & Development,21,5,4,Manager,1,Single,6811,No,3,14,18,5,1,Yes,40-49,10+ Years,5000-9999,1
+1208,22,Travel_Rarely,Research & Development,24,4,3,Research Scientist,4,Divorced,8697,No,3,23,17,5,5,No,20-29,10+ Years,5000-9999,0
+1209,39,Non-Travel,Human Resources,20,1,2,Laboratory Technician,2,Divorced,17775,Yes,2,27,6,5,6,No,30-39,10+ Years,15000+,0
+1210,55,Travel_Rarely,Sales,23,1,2,Sales Executive,4,Single,13039,No,4,15,8,15,3,No,50-60,10+ Years,10000-14999,0
+1211,38,Non-Travel,Sales,13,2,4,Sales Executive,2,Married,3439,No,2,15,11,11,0,No,30-39,10+ Years,Below 5000,0
+1212,45,Travel_Rarely,Sales,5,5,1,Laboratory Technician,3,Divorced,13634,Yes,2,39,6,1,5,No,40-49,10+ Years,10000-14999,0
+1213,22,Travel_Rarely,Sales,21,3,3,Manager,4,Single,2055,No,1,38,13,7,5,No,20-29,10+ Years,Below 5000,0
+1214,38,Travel_Rarely,Sales,9,3,2,Human Resources,1,Divorced,2105,Yes,3,5,14,13,4,No,30-39,3-5 Years,Below 5000,0
+1215,39,Travel_Frequently,Human Resources,25,2,2,Manager,4,Married,5201,No,3,1,14,14,6,No,30-39,0-2 Years,5000-9999,0
+1216,51,Travel_Frequently,Sales,29,2,1,Research Scientist,2,Married,17184,No,2,12,5,15,0,No,50-60,10+ Years,15000+,0
+1217,26,Travel_Frequently,Sales,25,4,1,Manufacturing Director,3,Single,2669,Yes,1,8,13,14,1,Yes,20-29,6-10 Years,Below 5000,1
+1218,60,Travel_Frequently,Research & Development,28,2,3,Human Resources,1,Divorced,14663,No,1,33,1,4,0,No,50-60,10+ Years,10000-14999,0
+1219,52,Travel_Frequently,Research & Development,22,2,4,Manager,4,Divorced,2966,No,1,16,7,15,3,No,50-60,10+ Years,Below 5000,0
+1220,59,Travel_Frequently,Research & Development,6,3,1,Manufacturing Director,2,Divorced,18691,No,4,26,12,4,2,No,50-60,10+ Years,15000+,0
+1221,58,Travel_Rarely,Sales,5,4,4,Manufacturing Director,1,Divorced,13656,No,2,28,5,1,5,No,50-60,10+ Years,10000-14999,0
+1222,37,Travel_Rarely,Research & Development,25,2,3,Laboratory Technician,3,Single,17893,No,4,36,4,15,6,No,30-39,10+ Years,15000+,0
+1223,59,Travel_Rarely,Sales,10,2,4,Research Scientist,1,Married,15089,No,1,21,4,3,6,No,50-60,10+ Years,15000+,0
+1224,20,Non-Travel,Sales,8,4,2,Research Scientist,3,Single,18493,No,1,23,0,11,0,No,20-29,10+ Years,15000+,0
+1225,30,Non-Travel,Human Resources,7,5,4,Research Scientist,1,Divorced,5632,Yes,1,6,8,8,4,No,30-39,6-10 Years,5000-9999,0
+1226,47,Travel_Rarely,Sales,7,4,3,Human Resources,4,Divorced,7684,No,3,33,5,8,3,No,40-49,10+ Years,5000-9999,0
+1227,44,Travel_Frequently,Research & Development,6,3,3,Sales Executive,2,Married,15266,No,2,11,6,5,2,No,40-49,10+ Years,15000+,0
+1228,42,Non-Travel,Research & Development,21,5,3,Human Resources,4,Divorced,18940,No,3,22,8,10,3,No,40-49,10+ Years,15000+,0
+1229,50,Travel_Rarely,Research & Development,29,1,4,Manager,4,Single,2104,No,4,14,4,14,6,No,50-60,10+ Years,Below 5000,0
+1230,49,Travel_Rarely,Research & Development,20,4,2,Manufacturing Director,3,Single,4047,No,3,32,13,8,1,No,40-49,10+ Years,Below 5000,0
+1231,54,Non-Travel,Sales,3,3,1,Manufacturing Director,3,Married,18529,No,2,12,4,3,2,No,50-60,10+ Years,15000+,0
+1232,26,Travel_Rarely,Research & Development,19,5,2,Sales Executive,3,Single,19257,No,3,22,7,14,6,No,20-29,10+ Years,15000+,0
+1233,35,Travel_Frequently,Human Resources,22,4,4,Manager,4,Single,18682,No,1,37,6,10,4,No,30-39,10+ Years,15000+,0
+1234,45,Travel_Rarely,Research & Development,15,2,4,Sales Executive,1,Single,10837,No,4,31,12,0,2,Yes,40-49,10+ Years,10000-14999,1
+1235,21,Non-Travel,Human Resources,4,4,1,Manufacturing Director,1,Single,17407,No,4,34,12,1,6,No,20-29,10+ Years,15000+,0
+1236,20,Non-Travel,Sales,28,1,4,Human Resources,4,Divorced,8382,No,1,0,7,12,4,Yes,20-29,0-2 Years,5000-9999,1
+1237,31,Non-Travel,Research & Development,12,4,3,Research Scientist,4,Single,2783,No,1,4,10,0,1,No,30-39,3-5 Years,Below 5000,0
+1238,24,Travel_Rarely,Sales,6,5,3,Manufacturing Director,2,Married,2370,Yes,1,12,17,7,4,Yes,20-29,10+ Years,Below 5000,1
+1239,56,Travel_Frequently,Research & Development,19,5,3,Laboratory Technician,3,Married,17908,No,2,4,18,8,3,No,50-60,3-5 Years,15000+,0
+1240,51,Travel_Frequently,Human Resources,4,4,3,Research Scientist,3,Single,2486,No,3,31,5,15,0,No,50-60,10+ Years,Below 5000,0
+1241,28,Travel_Rarely,Sales,15,5,3,Manufacturing Director,4,Married,16500,Yes,4,20,1,9,3,No,20-29,10+ Years,15000+,0
+1242,60,Travel_Frequently,Research & Development,9,2,4,Human Resources,4,Single,5196,Yes,3,23,12,11,6,No,50-60,10+ Years,5000-9999,0
+1243,54,Travel_Rarely,Sales,5,4,1,Sales Executive,1,Married,11552,No,1,17,10,5,6,No,50-60,10+ Years,10000-14999,0
+1244,38,Travel_Rarely,Research & Development,13,2,1,Research Scientist,4,Married,4261,No,1,20,0,1,5,No,30-39,10+ Years,Below 5000,0
+1245,35,Travel_Rarely,Research & Development,23,2,3,Human Resources,1,Single,12813,No,3,9,1,5,3,No,30-39,6-10 Years,10000-14999,0
+1246,22,Travel_Rarely,Human Resources,26,3,4,Manager,4,Single,11148,Yes,4,23,16,8,2,No,20-29,10+ Years,10000-14999,0
+1247,39,Travel_Rarely,Research & Development,18,4,2,Laboratory Technician,2,Divorced,10572,Yes,2,39,7,11,1,No,30-39,10+ Years,10000-14999,0
+1248,43,Travel_Frequently,Research & Development,5,5,2,Research Scientist,2,Single,17008,No,3,20,1,2,5,No,40-49,10+ Years,15000+,0
+1249,52,Travel_Rarely,Sales,25,2,4,Sales Executive,1,Single,15085,No,1,24,5,8,5,No,50-60,10+ Years,15000+,0
+1250,43,Travel_Frequently,Sales,16,3,3,Manager,3,Divorced,18622,Yes,1,22,4,1,5,Yes,40-49,10+ Years,15000+,1
+1251,30,Travel_Rarely,Sales,27,4,1,Human Resources,2,Single,8843,No,2,21,15,10,6,No,30-39,10+ Years,5000-9999,0
+1252,27,Travel_Rarely,Sales,19,4,4,Laboratory Technician,1,Single,3105,No,3,3,7,4,0,No,20-29,3-5 Years,Below 5000,0
+1253,55,Travel_Rarely,Research & Development,14,1,2,Sales Executive,4,Divorced,19770,Yes,2,33,18,10,4,No,50-60,10+ Years,15000+,0
+1254,57,Travel_Frequently,Research & Development,25,1,2,Human Resources,4,Single,12441,Yes,2,5,15,1,2,No,50-60,3-5 Years,10000-14999,0
+1255,59,Travel_Rarely,Research & Development,16,2,2,Human Resources,1,Single,11719,Yes,4,27,12,6,6,Yes,50-60,10+ Years,10000-14999,1
+1256,39,Travel_Rarely,Sales,27,1,3,Research Scientist,3,Divorced,4691,No,4,30,6,10,1,No,30-39,10+ Years,Below 5000,0
+1257,54,Travel_Frequently,Research & Development,15,2,2,Research Scientist,1,Divorced,13864,No,1,34,15,9,6,Yes,50-60,10+ Years,10000-14999,1
+1258,44,Travel_Rarely,Research & Development,22,5,4,Sales Executive,1,Married,3996,No,3,38,15,14,0,No,40-49,10+ Years,Below 5000,0
+1259,54,Travel_Rarely,Sales,4,2,4,Manufacturing Director,2,Single,3425,No,4,22,11,8,6,No,50-60,10+ Years,Below 5000,0
+1260,44,Travel_Rarely,Research & Development,7,1,2,Manufacturing Director,1,Married,18378,No,1,5,13,6,6,No,40-49,3-5 Years,15000+,0
+1261,48,Travel_Frequently,Research & Development,16,5,4,Human Resources,1,Married,8849,No,3,15,17,11,3,No,40-49,10+ Years,5000-9999,0
+1262,37,Travel_Rarely,Sales,24,1,2,Research Scientist,4,Divorced,5247,No,1,1,17,4,1,No,30-39,0-2 Years,5000-9999,0
+1263,37,Travel_Frequently,Research & Development,22,2,2,Laboratory Technician,2,Single,3490,Yes,4,23,15,14,5,No,30-39,10+ Years,Below 5000,0
+1264,21,Travel_Rarely,Research & Development,21,3,1,Laboratory Technician,4,Single,19608,No,1,16,15,3,1,No,20-29,10+ Years,15000+,0
+1265,54,Non-Travel,Sales,22,4,3,Human Resources,4,Divorced,16310,No,3,0,12,11,1,No,50-60,0-2 Years,15000+,0
+1266,35,Travel_Frequently,Human Resources,21,1,3,Research Scientist,3,Married,19216,No,3,5,8,3,3,No,30-39,3-5 Years,15000+,0
+1267,60,Non-Travel,Research & Development,8,2,1,Sales Executive,3,Divorced,17401,No,1,4,8,14,4,No,50-60,3-5 Years,15000+,0
+1268,55,Travel_Rarely,Research & Development,17,5,1,Sales Executive,2,Single,14884,Yes,3,28,12,9,6,No,50-60,10+ Years,10000-14999,0
+1269,52,Travel_Frequently,Research & Development,16,1,3,Sales Executive,2,Divorced,6795,No,1,11,3,7,2,No,50-60,10+ Years,5000-9999,0
+1270,23,Travel_Rarely,Research & Development,27,1,2,Laboratory Technician,3,Single,3646,No,3,38,8,9,5,No,20-29,10+ Years,Below 5000,0
+1271,52,Travel_Rarely,Research & Development,23,4,2,Research Scientist,3,Married,18142,No,1,2,14,12,4,No,50-60,0-2 Years,15000+,0
+1272,33,Travel_Rarely,Research & Development,10,2,3,Research Scientist,3,Single,16306,No,1,0,13,9,0,No,30-39,0-2 Years,15000+,0
+1273,40,Travel_Frequently,Sales,10,3,2,Laboratory Technician,3,Married,18824,No,1,26,18,13,6,No,40-49,10+ Years,15000+,0
+1274,39,Non-Travel,Research & Development,27,5,1,Sales Executive,3,Married,7956,No,2,23,11,9,5,No,30-39,10+ Years,5000-9999,0
+1275,27,Travel_Frequently,Research & Development,2,2,2,Sales Executive,4,Single,15928,No,3,18,5,9,2,No,20-29,10+ Years,15000+,0
+1276,26,Travel_Rarely,Research & Development,9,5,2,Human Resources,2,Single,11721,No,4,7,2,9,6,No,20-29,6-10 Years,10000-14999,0
+1277,22,Travel_Rarely,Sales,17,1,4,Manufacturing Director,4,Married,13157,No,1,1,15,0,0,No,20-29,0-2 Years,10000-14999,0
+1278,36,Travel_Frequently,Research & Development,11,4,4,Manager,4,Divorced,4367,No,2,29,16,4,3,No,30-39,10+ Years,Below 5000,0
+1279,52,Travel_Rarely,Sales,10,4,4,Manufacturing Director,1,Single,8696,No,4,29,15,13,4,No,50-60,10+ Years,5000-9999,0
+1280,31,Travel_Rarely,Sales,22,3,2,Research Scientist,4,Married,7190,No,1,38,5,1,6,No,30-39,10+ Years,5000-9999,0
+1281,41,Travel_Rarely,Sales,25,4,3,Research Scientist,3,Married,6663,Yes,4,31,7,15,5,No,40-49,10+ Years,5000-9999,0
+1282,41,Travel_Rarely,Research & Development,17,1,1,Research Scientist,3,Divorced,9062,Yes,2,0,18,12,1,No,40-49,0-2 Years,5000-9999,0
+1283,49,Travel_Rarely,Research & Development,4,3,2,Manufacturing Director,1,Single,6331,No,4,37,1,10,2,No,40-49,10+ Years,5000-9999,0
+1284,57,Travel_Rarely,Research & Development,16,2,3,Manager,1,Married,13880,No,1,12,13,8,6,Yes,50-60,10+ Years,10000-14999,1
+1285,57,Travel_Rarely,Sales,20,4,2,Human Resources,1,Divorced,18246,No,4,10,11,6,5,No,50-60,6-10 Years,15000+,0
+1286,27,Travel_Rarely,Research & Development,15,3,1,Manufacturing Director,1,Married,5262,No,4,9,16,15,1,Yes,20-29,6-10 Years,5000-9999,1
+1287,46,Non-Travel,Research & Development,25,1,2,Manager,1,Single,15320,Yes,1,25,14,9,5,No,40-49,10+ Years,15000+,0
+1288,46,Travel_Rarely,Research & Development,27,5,1,Sales Executive,4,Divorced,9036,No,2,19,17,7,6,No,40-49,10+ Years,5000-9999,0
+1289,53,Travel_Rarely,Sales,21,5,2,Sales Executive,1,Married,6677,No,2,16,15,5,0,Yes,50-60,10+ Years,5000-9999,1
+1290,40,Travel_Frequently,Research & Development,5,1,1,Research Scientist,4,Divorced,9972,No,4,16,12,8,1,No,40-49,10+ Years,5000-9999,0
+1291,49,Travel_Rarely,Human Resources,6,1,2,Laboratory Technician,2,Single,17329,No,3,3,16,5,1,No,40-49,3-5 Years,15000+,0
+1292,52,Non-Travel,Research & Development,17,5,1,Research Scientist,1,Divorced,6264,No,4,4,7,6,5,Yes,50-60,3-5 Years,5000-9999,1
+1293,47,Travel_Frequently,Sales,1,3,4,Laboratory Technician,1,Single,5133,Yes,3,22,0,6,3,No,40-49,10+ Years,5000-9999,0
+1294,52,Travel_Rarely,Sales,25,5,2,Manager,4,Married,13612,No,4,9,2,15,6,No,50-60,6-10 Years,10000-14999,0
+1295,24,Travel_Rarely,Research & Development,19,1,2,Sales Executive,2,Single,19849,Yes,2,27,15,8,3,No,20-29,10+ Years,15000+,0
+1296,38,Travel_Frequently,Human Resources,4,4,3,Manufacturing Director,4,Married,16158,No,4,32,1,10,4,No,30-39,10+ Years,15000+,0
+1297,23,Non-Travel,Research & Development,17,2,3,Laboratory Technician,4,Married,11735,No,4,25,14,7,0,No,20-29,10+ Years,10000-14999,0
+1298,54,Travel_Rarely,Research & Development,9,4,1,Manager,1,Single,3689,No,3,28,0,12,3,No,50-60,10+ Years,Below 5000,0
+1299,36,Travel_Rarely,Sales,24,4,2,Sales Executive,3,Married,11763,No,2,26,8,0,5,No,30-39,10+ Years,10000-14999,0
+1300,47,Travel_Rarely,Research & Development,2,1,1,Manufacturing Director,3,Divorced,9727,No,3,17,15,3,6,No,40-49,10+ Years,5000-9999,0
+1301,49,Non-Travel,Research & Development,8,5,4,Laboratory Technician,4,Married,9764,No,4,39,3,6,3,No,40-49,10+ Years,5000-9999,0
+1302,48,Travel_Rarely,Research & Development,15,3,3,Research Scientist,1,Single,15003,Yes,1,9,11,10,4,No,40-49,6-10 Years,15000+,0
+1303,25,Non-Travel,Research & Development,7,4,1,Research Scientist,2,Divorced,2818,No,4,4,0,7,2,Yes,20-29,3-5 Years,Below 5000,1
+1304,54,Travel_Rarely,Human Resources,27,5,1,Research Scientist,3,Divorced,16439,No,4,9,0,6,4,No,50-60,6-10 Years,15000+,0
+1305,60,Travel_Rarely,Sales,6,3,3,Manager,2,Married,17077,No,3,20,6,11,1,No,50-60,10+ Years,15000+,0
+1306,56,Travel_Rarely,Research & Development,1,4,2,Research Scientist,3,Married,6521,No,1,23,17,2,6,No,50-60,10+ Years,5000-9999,0
+1307,43,Travel_Rarely,Sales,15,3,1,Human Resources,1,Single,3124,Yes,1,37,14,14,1,No,40-49,10+ Years,Below 5000,0
+1308,48,Travel_Rarely,Research & Development,23,5,3,Sales Executive,4,Divorced,7660,Yes,3,2,12,3,3,No,40-49,0-2 Years,5000-9999,0
+1309,50,Travel_Rarely,Research & Development,26,2,2,Manager,2,Single,7641,No,2,39,15,11,3,No,50-60,10+ Years,5000-9999,0
+1310,54,Travel_Rarely,Research & Development,7,5,4,Manufacturing Director,2,Married,19513,No,1,30,6,6,4,No,50-60,10+ Years,15000+,0
+1311,52,Travel_Frequently,Research & Development,29,1,3,Research Scientist,4,Divorced,3702,No,1,40,15,7,4,No,50-60,10+ Years,Below 5000,0
+1312,40,Travel_Rarely,Research & Development,25,3,1,Sales Executive,2,Single,13139,No,3,36,12,6,5,No,40-49,10+ Years,10000-14999,0
+1313,51,Travel_Rarely,Human Resources,17,2,4,Laboratory Technician,3,Single,17702,Yes,2,1,13,5,0,Yes,50-60,0-2 Years,15000+,1
+1314,42,Non-Travel,Research & Development,2,3,2,Research Scientist,4,Single,8523,No,2,1,16,8,5,No,40-49,0-2 Years,5000-9999,0
+1315,52,Travel_Frequently,Sales,27,3,2,Sales Executive,3,Single,14397,Yes,4,38,11,8,1,No,50-60,10+ Years,10000-14999,0
+1316,22,Non-Travel,Research & Development,9,4,3,Human Resources,3,Single,10111,No,4,33,12,10,5,No,20-29,10+ Years,10000-14999,0
+1317,37,Non-Travel,Research & Development,29,1,3,Laboratory Technician,1,Divorced,4401,Yes,3,19,14,12,4,No,30-39,10+ Years,Below 5000,0
+1318,44,Travel_Rarely,Research & Development,9,3,3,Human Resources,3,Single,11481,No,2,32,3,6,6,No,40-49,10+ Years,10000-14999,0
+1319,50,Travel_Rarely,Research & Development,13,5,2,Manufacturing Director,1,Divorced,12067,Yes,3,3,1,7,5,Yes,50-60,3-5 Years,10000-14999,1
+1320,22,Travel_Frequently,Human Resources,6,5,4,Sales Executive,2,Single,15376,No,4,10,17,5,2,No,20-29,6-10 Years,15000+,0
+1321,59,Travel_Frequently,Sales,6,4,2,Human Resources,2,Married,15824,No,3,4,1,0,0,No,50-60,3-5 Years,15000+,0
+1322,43,Travel_Rarely,Human Resources,20,1,1,Manufacturing Director,1,Married,15444,No,3,24,14,0,4,No,40-49,10+ Years,15000+,0
+1323,51,Travel_Frequently,Sales,20,1,2,Sales Executive,3,Single,14879,No,1,36,18,15,6,No,50-60,10+ Years,10000-14999,0
+1324,41,Travel_Rarely,Sales,21,5,1,Sales Executive,4,Married,18112,No,1,33,14,5,3,No,40-49,10+ Years,15000+,0
+1325,42,Travel_Rarely,Sales,3,2,4,Human Resources,4,Divorced,2539,Yes,1,8,9,1,5,Yes,40-49,6-10 Years,Below 5000,1
+1326,21,Travel_Rarely,Research & Development,17,4,3,Sales Executive,1,Single,12974,No,4,5,10,13,4,Yes,20-29,3-5 Years,10000-14999,1
+1327,46,Travel_Rarely,Research & Development,17,4,3,Research Scientist,2,Divorced,15846,No,3,17,9,7,3,Yes,40-49,10+ Years,15000+,1
+1328,21,Travel_Rarely,Sales,12,5,2,Sales Executive,2,Single,7615,Yes,1,13,4,0,3,No,20-29,10+ Years,5000-9999,0
+1329,45,Travel_Rarely,Research & Development,16,5,3,Manager,4,Married,18016,Yes,1,18,8,12,1,Yes,40-49,10+ Years,15000+,1
+1330,36,Travel_Frequently,Research & Development,15,2,4,Manufacturing Director,1,Divorced,4956,No,1,13,18,1,1,No,30-39,10+ Years,Below 5000,0
+1331,59,Travel_Rarely,Sales,13,2,3,Sales Executive,4,Married,10077,No,4,39,12,7,6,No,50-60,10+ Years,10000-14999,0
+1332,52,Travel_Rarely,Research & Development,23,1,2,Manager,3,Married,5722,No,4,16,17,15,4,No,50-60,10+ Years,5000-9999,0
+1333,28,Travel_Frequently,Research & Development,1,4,4,Sales Executive,3,Single,14059,No,3,34,16,11,6,No,20-29,10+ Years,10000-14999,0
+1334,58,Non-Travel,Research & Development,17,4,1,Sales Executive,1,Divorced,7087,Yes,3,28,5,5,4,Yes,50-60,10+ Years,5000-9999,1
+1335,48,Travel_Frequently,Human Resources,3,5,2,Human Resources,1,Married,12338,Yes,3,16,9,11,2,No,40-49,10+ Years,10000-14999,0
+1336,45,Travel_Frequently,Research & Development,26,1,1,Research Scientist,3,Single,4170,No,1,7,1,9,0,No,40-49,6-10 Years,Below 5000,0
+1337,54,Travel_Frequently,Human Resources,15,4,4,Manufacturing Director,2,Single,5391,Yes,2,0,5,1,0,Yes,50-60,0-2 Years,5000-9999,1
+1338,44,Travel_Rarely,Research & Development,4,1,2,Research Scientist,1,Single,8942,No,4,35,12,1,4,No,40-49,10+ Years,5000-9999,0
+1339,43,Travel_Rarely,Research & Development,4,1,2,Laboratory Technician,3,Married,20000,No,1,6,17,10,1,No,40-49,6-10 Years,15000+,0
+1340,32,Travel_Rarely,Sales,18,5,4,Human Resources,3,Single,15806,Yes,1,4,6,13,5,No,30-39,3-5 Years,15000+,0
+1341,26,Travel_Rarely,Research & Development,17,1,3,Human Resources,2,Divorced,16792,No,3,23,1,15,6,No,20-29,10+ Years,15000+,0
+1342,55,Travel_Rarely,Research & Development,19,2,2,Research Scientist,2,Divorced,14809,Yes,3,27,13,6,2,No,50-60,10+ Years,10000-14999,0
+1343,39,Travel_Frequently,Sales,11,2,2,Human Resources,2,Married,16855,No,1,16,4,4,0,No,30-39,10+ Years,15000+,0
+1344,20,Travel_Rarely,Sales,20,3,1,Research Scientist,2,Divorced,11108,Yes,4,36,17,4,4,No,20-29,10+ Years,10000-14999,0
+1345,27,Travel_Rarely,Research & Development,3,5,3,Human Resources,4,Single,8458,No,4,19,10,7,1,No,20-29,10+ Years,5000-9999,0
+1346,35,Travel_Rarely,Research & Development,8,3,1,Sales Executive,2,Married,4756,No,1,2,9,11,1,No,30-39,0-2 Years,Below 5000,0
+1347,33,Travel_Frequently,Research & Development,14,2,1,Research Scientist,4,Single,8853,No,2,36,10,15,1,No,30-39,10+ Years,5000-9999,0
+1348,31,Travel_Rarely,Research & Development,26,3,3,Research Scientist,1,Married,9709,No,2,25,1,11,6,No,30-39,10+ Years,5000-9999,0
+1349,42,Travel_Frequently,Sales,1,5,3,Manager,3,Married,14847,Yes,4,14,14,6,5,No,40-49,10+ Years,10000-14999,0
+1350,34,Travel_Rarely,Research & Development,14,5,4,Human Resources,4,Single,19352,No,3,7,6,11,3,No,30-39,6-10 Years,15000+,0
+1351,47,Travel_Rarely,Sales,2,1,3,Human Resources,1,Divorced,9297,No,2,12,8,13,6,No,40-49,10+ Years,5000-9999,0
+1352,53,Travel_Rarely,Research & Development,29,4,2,Research Scientist,1,Divorced,18256,No,2,2,4,8,5,Yes,50-60,0-2 Years,15000+,1
+1353,21,Travel_Frequently,Research & Development,23,1,3,Sales Executive,4,Married,5203,Yes,3,0,6,3,1,Yes,20-29,0-2 Years,5000-9999,1
+1354,51,Travel_Rarely,Research & Development,4,5,4,Sales Executive,1,Single,8499,No,2,8,1,9,4,No,50-60,6-10 Years,5000-9999,0
+1355,42,Travel_Frequently,Research & Development,24,2,4,Manufacturing Director,1,Single,7173,Yes,1,30,2,3,2,Yes,40-49,10+ Years,5000-9999,1
+1356,41,Travel_Rarely,Research & Development,27,2,4,Sales Executive,4,Married,19273,No,2,40,1,1,5,No,40-49,10+ Years,15000+,0
+1357,44,Travel_Rarely,Research & Development,29,1,3,Human Resources,1,Divorced,13650,Yes,3,25,18,2,4,Yes,40-49,10+ Years,10000-14999,1
+1358,41,Travel_Frequently,Research & Development,19,5,3,Manager,2,Single,11173,No,1,16,3,0,6,No,40-49,10+ Years,10000-14999,0
+1359,41,Travel_Frequently,Research & Development,6,2,1,Research Scientist,2,Divorced,9382,Yes,2,33,6,0,6,Yes,40-49,10+ Years,5000-9999,1
+1360,25,Travel_Frequently,Research & Development,25,5,1,Laboratory Technician,3,Divorced,2801,No,4,8,6,6,1,No,20-29,6-10 Years,Below 5000,0
+1361,34,Travel_Frequently,Research & Development,1,2,2,Manager,1,Married,10234,No,1,12,16,13,2,No,30-39,10+ Years,10000-14999,0
+1362,56,Travel_Frequently,Research & Development,17,5,1,Laboratory Technician,3,Married,15897,Yes,1,4,18,15,0,Yes,50-60,3-5 Years,15000+,1
+1363,52,Travel_Frequently,Research & Development,8,3,2,Manager,2,Divorced,17197,No,4,40,15,13,0,No,50-60,10+ Years,15000+,0
+1364,27,Travel_Frequently,Sales,19,5,4,Sales Executive,2,Single,11969,Yes,4,12,2,4,6,No,20-29,10+ Years,10000-14999,0
+1365,24,Travel_Frequently,Research & Development,21,5,1,Human Resources,2,Single,5201,No,2,0,14,2,4,No,20-29,0-2 Years,5000-9999,0
+1366,58,Travel_Frequently,Research & Development,1,1,3,Laboratory Technician,1,Married,18733,No,2,24,13,6,2,No,50-60,10+ Years,15000+,0
+1367,23,Travel_Rarely,Sales,5,3,1,Manager,1,Divorced,11972,No,3,3,14,13,4,Yes,20-29,3-5 Years,10000-14999,1
+1368,25,Travel_Frequently,Sales,27,4,2,Human Resources,2,Single,2583,No,3,35,13,1,2,No,20-29,10+ Years,Below 5000,0
+1369,51,Travel_Rarely,Sales,16,1,1,Laboratory Technician,3,Single,14719,Yes,1,9,6,2,2,No,50-60,6-10 Years,10000-14999,0
+1370,49,Travel_Frequently,Research & Development,6,4,4,Research Scientist,3,Married,5377,No,4,27,2,0,6,Yes,40-49,10+ Years,5000-9999,1
+1371,54,Travel_Frequently,Research & Development,8,2,3,Manager,4,Divorced,16855,Yes,4,5,16,15,4,Yes,50-60,3-5 Years,15000+,1
+1372,59,Travel_Rarely,Research & Development,13,4,2,Research Scientist,2,Single,5401,No,3,26,9,7,6,No,50-60,10+ Years,5000-9999,0
+1373,35,Travel_Frequently,Research & Development,16,5,3,Sales Executive,3,Married,15636,No,1,11,14,1,2,No,30-39,10+ Years,15000+,0
+1374,32,Travel_Rarely,Research & Development,3,4,3,Research Scientist,2,Single,17738,No,1,2,5,14,5,No,30-39,0-2 Years,15000+,0
+1375,49,Travel_Rarely,Research & Development,19,1,2,Research Scientist,3,Single,8772,Yes,3,32,16,6,1,No,40-49,10+ Years,5000-9999,0
+1376,38,Travel_Frequently,Research & Development,12,1,3,Manufacturing Director,4,Single,12131,No,3,9,16,10,2,No,30-39,6-10 Years,10000-14999,0
+1377,36,Travel_Rarely,Research & Development,16,4,3,Manager,4,Married,2788,No,3,30,13,8,5,No,30-39,10+ Years,Below 5000,0
+1378,38,Travel_Frequently,Human Resources,27,1,1,Sales Executive,2,Divorced,18184,Yes,2,14,17,5,2,No,30-39,10+ Years,15000+,0
+1379,47,Travel_Frequently,Research & Development,11,1,3,Research Scientist,3,Married,4889,No,1,6,4,1,5,No,40-49,6-10 Years,Below 5000,0
+1380,45,Travel_Rarely,Sales,10,4,3,Human Resources,1,Divorced,11569,No,1,35,7,1,4,No,40-49,10+ Years,10000-14999,0
+1381,56,Travel_Rarely,Research & Development,25,3,3,Laboratory Technician,4,Single,12141,No,1,13,6,8,0,No,50-60,10+ Years,10000-14999,0
+1382,45,Travel_Rarely,Research & Development,20,3,3,Research Scientist,2,Divorced,13934,No,3,13,3,9,3,No,40-49,10+ Years,10000-14999,0
+1383,42,Travel_Rarely,Research & Development,4,2,2,Sales Executive,2,Single,11769,No,3,2,17,7,2,No,40-49,0-2 Years,10000-14999,0
+1384,28,Non-Travel,Sales,12,1,4,Research Scientist,3,Single,9612,Yes,3,2,4,13,3,No,20-29,0-2 Years,5000-9999,0
+1385,31,Travel_Rarely,Sales,23,4,1,Laboratory Technician,2,Married,18205,No,3,21,15,13,2,No,30-39,10+ Years,15000+,0
+1386,20,Travel_Rarely,Research & Development,2,1,3,Sales Executive,4,Single,15934,Yes,4,18,13,13,4,No,20-29,10+ Years,15000+,0
+1387,20,Travel_Rarely,Sales,24,5,3,Manager,2,Married,12095,No,3,34,18,8,4,Yes,20-29,10+ Years,10000-14999,1
+1388,53,Travel_Rarely,Research & Development,22,1,2,Sales Executive,2,Divorced,6240,No,2,11,13,3,5,No,50-60,10+ Years,5000-9999,0
+1389,51,Travel_Frequently,Sales,19,1,4,Manager,1,Divorced,12748,No,4,4,8,3,2,No,50-60,3-5 Years,10000-14999,0
+1390,44,Travel_Rarely,Research & Development,25,3,3,Sales Executive,1,Single,7298,No,4,9,5,14,4,No,40-49,6-10 Years,5000-9999,0
+1391,59,Travel_Frequently,Research & Development,5,4,2,Laboratory Technician,4,Married,3861,Yes,3,40,16,14,4,Yes,50-60,10+ Years,Below 5000,1
+1392,20,Travel_Rarely,Research & Development,8,1,1,Laboratory Technician,3,Single,16142,No,1,32,18,15,2,No,20-29,10+ Years,15000+,0
+1393,35,Non-Travel,Research & Development,7,3,1,Sales Executive,1,Married,9320,No,3,12,11,1,5,No,30-39,10+ Years,5000-9999,0
+1394,58,Travel_Rarely,Sales,14,2,3,Research Scientist,3,Married,13367,Yes,1,34,3,13,5,No,50-60,10+ Years,10000-14999,0
+1395,24,Travel_Rarely,Sales,24,3,3,Laboratory Technician,4,Married,19482,No,3,31,15,9,5,No,20-29,10+ Years,15000+,0
+1396,41,Non-Travel,Research & Development,23,3,4,Manager,1,Divorced,7247,No,3,10,10,0,5,No,40-49,6-10 Years,5000-9999,0
+1397,48,Travel_Rarely,Research & Development,3,3,4,Manager,3,Married,3734,No,1,37,3,9,0,No,40-49,10+ Years,Below 5000,0
+1398,22,Non-Travel,Human Resources,18,1,3,Human Resources,1,Divorced,6663,Yes,1,23,16,12,2,No,20-29,10+ Years,5000-9999,0
+1399,31,Travel_Frequently,Research & Development,16,1,2,Manufacturing Director,4,Married,7909,No,1,34,7,3,6,Yes,30-39,10+ Years,5000-9999,1
+1400,45,Travel_Rarely,Research & Development,23,2,4,Manufacturing Director,4,Divorced,14818,Yes,1,18,13,9,0,Yes,40-49,10+ Years,10000-14999,1
+1401,35,Travel_Rarely,Research & Development,19,5,3,Manufacturing Director,1,Divorced,19064,Yes,2,5,1,9,4,No,30-39,3-5 Years,15000+,0
+1402,56,Travel_Frequently,Research & Development,19,5,4,Manager,3,Divorced,10163,Yes,1,39,10,10,0,No,50-60,10+ Years,10000-14999,0
+1403,41,Travel_Rarely,Sales,18,5,3,Human Resources,2,Single,15358,Yes,3,34,10,7,6,No,40-49,10+ Years,15000+,0
+1404,48,Travel_Rarely,Human Resources,20,2,1,Manufacturing Director,2,Married,8668,Yes,3,3,5,1,6,No,40-49,3-5 Years,5000-9999,0
+1405,33,Travel_Rarely,Research & Development,16,5,3,Manufacturing Director,1,Single,15016,No,2,32,13,12,6,Yes,30-39,10+ Years,15000+,1
+1406,47,Travel_Rarely,Research & Development,8,5,1,Sales Executive,3,Married,10001,No,1,12,9,11,5,No,40-49,10+ Years,10000-14999,0
+1407,24,Travel_Rarely,Sales,28,3,4,Sales Executive,2,Married,11921,Yes,3,35,7,10,4,No,20-29,10+ Years,10000-14999,0
+1408,49,Travel_Frequently,Research & Development,1,1,3,Sales Executive,4,Single,4191,Yes,2,18,6,7,0,No,40-49,10+ Years,Below 5000,0
+1409,24,Non-Travel,Research & Development,17,1,4,Research Scientist,3,Divorced,10859,No,3,11,7,0,0,Yes,20-29,10+ Years,10000-14999,1
+1410,31,Non-Travel,Research & Development,12,3,1,Manufacturing Director,2,Married,10872,No,2,10,7,14,2,No,30-39,6-10 Years,10000-14999,0
+1411,35,Travel_Frequently,Research & Development,21,3,3,Research Scientist,3,Divorced,6922,Yes,2,5,1,0,0,No,30-39,3-5 Years,5000-9999,0
+1412,45,Travel_Rarely,Research & Development,11,3,4,Human Resources,1,Single,6392,Yes,4,11,15,3,4,No,40-49,10+ Years,5000-9999,0
+1413,45,Travel_Frequently,Human Resources,5,1,1,Manager,3,Divorced,15541,Yes,4,26,8,6,5,No,40-49,10+ Years,15000+,0
+1414,40,Travel_Rarely,Sales,27,5,4,Manufacturing Director,2,Married,17015,Yes,1,40,12,8,2,Yes,40-49,10+ Years,15000+,1
+1415,58,Travel_Rarely,Research & Development,12,3,2,Manager,1,Married,5227,Yes,4,24,11,15,0,Yes,50-60,10+ Years,5000-9999,1
+1416,55,Travel_Rarely,Sales,17,2,1,Sales Executive,3,Married,4024,No,2,2,16,4,2,Yes,50-60,0-2 Years,Below 5000,1
+1417,52,Travel_Rarely,Research & Development,6,3,1,Manufacturing Director,4,Single,18713,Yes,3,2,1,1,3,No,50-60,0-2 Years,15000+,0
+1418,49,Travel_Frequently,Human Resources,1,4,1,Laboratory Technician,2,Married,4486,No,3,19,12,11,2,No,40-49,10+ Years,Below 5000,0
+1419,56,Travel_Frequently,Sales,5,3,3,Research Scientist,1,Single,3155,Yes,1,27,0,6,6,No,50-60,10+ Years,Below 5000,0
+1420,42,Travel_Rarely,Research & Development,25,1,3,Research Scientist,3,Divorced,12082,No,4,22,18,10,5,No,40-49,10+ Years,10000-14999,0
+1421,29,Travel_Rarely,Sales,28,3,3,Manufacturing Director,4,Married,6477,No,1,2,10,1,6,No,20-29,0-2 Years,5000-9999,0
+1422,24,Non-Travel,Human Resources,14,4,2,Sales Executive,2,Married,9086,No,2,23,4,8,3,No,20-29,10+ Years,5000-9999,0
+1423,55,Travel_Rarely,Research & Development,5,2,2,Research Scientist,4,Married,4317,No,4,39,0,8,6,No,50-60,10+ Years,Below 5000,0
+1424,53,Travel_Rarely,Research & Development,22,5,1,Sales Executive,3,Divorced,5621,No,1,5,12,2,3,No,50-60,3-5 Years,5000-9999,0
+1425,50,Travel_Rarely,Sales,24,3,2,Human Resources,3,Married,6491,No,3,19,7,12,2,No,50-60,10+ Years,5000-9999,0
+1426,29,Travel_Frequently,Human Resources,27,4,4,Manager,1,Single,17916,No,3,10,5,15,4,No,20-29,6-10 Years,15000+,0
+1427,38,Travel_Frequently,Research & Development,1,4,1,Laboratory Technician,4,Divorced,17248,No,1,31,16,7,5,No,30-39,10+ Years,15000+,0
+1428,51,Travel_Rarely,Research & Development,18,2,1,Manager,1,Divorced,4511,No,1,26,11,10,4,No,50-60,10+ Years,Below 5000,0
+1429,20,Travel_Rarely,Research & Development,16,1,4,Manager,2,Divorced,11546,No,1,20,0,3,5,No,20-29,10+ Years,10000-14999,0
+1430,24,Travel_Frequently,Sales,9,3,1,Human Resources,1,Divorced,17612,No,2,12,2,2,5,No,20-29,10+ Years,15000+,0
+1431,23,Travel_Frequently,Research & Development,19,4,2,Research Scientist,2,Divorced,9848,No,2,21,13,0,6,No,20-29,10+ Years,5000-9999,0
+1432,35,Travel_Rarely,Sales,22,2,3,Laboratory Technician,3,Single,16274,Yes,3,34,7,4,6,No,30-39,10+ Years,15000+,0
+1433,43,Non-Travel,Research & Development,5,5,4,Research Scientist,3,Divorced,19677,Yes,2,21,10,12,4,No,40-49,10+ Years,15000+,0
+1434,35,Travel_Rarely,Research & Development,27,4,2,Manufacturing Director,4,Married,4465,No,2,27,13,13,1,No,30-39,10+ Years,Below 5000,0
+1435,21,Travel_Rarely,Sales,2,2,4,Manager,2,Divorced,18304,Yes,4,20,7,10,3,No,20-29,10+ Years,15000+,0
+1436,47,Non-Travel,Sales,15,1,4,Manufacturing Director,3,Divorced,17669,No,2,17,2,3,6,No,40-49,10+ Years,15000+,0
+1437,51,Travel_Rarely,Sales,7,1,1,Sales Executive,4,Divorced,13294,Yes,4,30,6,0,6,Yes,50-60,10+ Years,10000-14999,1
+1438,46,Travel_Rarely,Research & Development,4,4,1,Manager,4,Divorced,5175,No,2,36,18,9,6,No,40-49,10+ Years,5000-9999,0
+1439,39,Travel_Rarely,Research & Development,1,4,2,Research Scientist,1,Divorced,9849,No,3,20,3,15,2,No,30-39,10+ Years,5000-9999,0
+1440,43,Travel_Rarely,Research & Development,13,3,4,Manager,4,Single,14473,No,1,13,15,7,4,No,40-49,10+ Years,10000-14999,0
+1441,31,Non-Travel,Sales,20,2,1,Sales Executive,3,Single,11425,No,3,24,12,7,4,No,30-39,10+ Years,10000-14999,0
+1442,54,Travel_Rarely,Sales,22,4,1,Human Resources,1,Divorced,14222,No,2,26,18,12,6,Yes,50-60,10+ Years,10000-14999,1
+1443,52,Travel_Frequently,Research & Development,7,3,4,Manufacturing Director,2,Single,10444,No,1,39,4,7,2,No,50-60,10+ Years,10000-14999,0
+1444,52,Travel_Rarely,Sales,15,3,2,Manufacturing Director,2,Married,10210,No,1,22,4,2,6,No,50-60,10+ Years,10000-14999,0
+1445,56,Travel_Rarely,Human Resources,23,4,2,Research Scientist,3,Divorced,4759,Yes,1,30,3,5,3,Yes,50-60,10+ Years,Below 5000,1
+1446,31,Travel_Rarely,Research & Development,14,1,4,Manager,3,Married,18091,No,4,28,1,11,2,No,30-39,10+ Years,15000+,0
+1447,22,Travel_Frequently,Research & Development,23,2,2,Research Scientist,1,Married,2002,No,3,29,12,11,6,No,20-29,10+ Years,Below 5000,0
+1448,20,Travel_Rarely,Research & Development,19,2,1,Human Resources,1,Divorced,19643,No,4,25,15,6,5,No,20-29,10+ Years,15000+,0
+1449,52,Travel_Frequently,Research & Development,22,1,4,Manager,3,Married,10190,No,1,19,1,15,1,No,50-60,10+ Years,10000-14999,0
+1450,59,Travel_Rarely,Sales,29,4,1,Manager,3,Married,17248,No,3,37,18,8,5,No,50-60,10+ Years,15000+,0
+1451,29,Non-Travel,Sales,24,2,3,Research Scientist,2,Married,7773,Yes,3,18,16,4,1,No,20-29,10+ Years,5000-9999,0
+1452,48,Travel_Rarely,Sales,20,4,3,Research Scientist,2,Divorced,14786,Yes,2,26,4,8,2,No,40-49,10+ Years,10000-14999,0
+1453,32,Travel_Frequently,Research & Development,29,4,2,Sales Executive,2,Divorced,17037,No,4,24,17,15,5,No,30-39,10+ Years,15000+,0
+1454,31,Travel_Frequently,Sales,24,3,3,Human Resources,3,Married,3885,No,4,39,17,5,3,Yes,30-39,10+ Years,Below 5000,1
+1455,50,Travel_Frequently,Research & Development,18,1,1,Sales Executive,4,Divorced,9060,No,2,37,7,9,5,No,50-60,10+ Years,5000-9999,0
+1456,21,Travel_Frequently,Human Resources,10,4,3,Manufacturing Director,3,Divorced,18331,Yes,4,22,14,15,4,No,20-29,10+ Years,15000+,0
+1457,54,Travel_Frequently,Research & Development,9,5,1,Manager,3,Married,9844,No,1,28,12,9,1,No,50-60,10+ Years,5000-9999,0
+1458,42,Travel_Rarely,Research & Development,25,1,2,Research Scientist,2,Divorced,15450,No,1,14,12,9,1,No,40-49,10+ Years,15000+,0
+1459,36,Travel_Rarely,Sales,8,2,2,Manager,3,Single,11491,No,4,2,15,3,6,No,30-39,0-2 Years,10000-14999,0
+1460,45,Travel_Rarely,Research & Development,26,3,1,Manager,1,Divorced,11268,Yes,2,9,12,12,3,Yes,40-49,6-10 Years,10000-14999,1
+1461,27,Non-Travel,Research & Development,29,2,3,Laboratory Technician,3,Single,11139,Yes,3,14,1,15,1,No,20-29,10+ Years,10000-14999,0
+1462,48,Travel_Rarely,Sales,10,2,2,Manufacturing Director,3,Married,8791,Yes,4,15,2,0,1,No,40-49,10+ Years,5000-9999,0
+1463,45,Travel_Frequently,Sales,17,1,4,Laboratory Technician,3,Divorced,9171,Yes,3,16,14,0,6,No,40-49,10+ Years,5000-9999,0
+1464,29,Travel_Rarely,Human Resources,2,2,2,Manager,3,Married,19253,Yes,2,18,18,13,3,No,20-29,10+ Years,15000+,0
+1465,45,Travel_Rarely,Research & Development,6,4,3,Research Scientist,4,Married,2093,Yes,3,10,12,9,5,No,40-49,6-10 Years,Below 5000,0
+1466,53,Travel_Rarely,Research & Development,26,2,4,Manager,3,Married,4987,No,2,4,4,4,2,No,50-60,3-5 Years,Below 5000,0
+1467,60,Travel_Frequently,Research & Development,5,3,3,Manufacturing Director,1,Married,14847,No,2,4,5,12,5,No,50-60,3-5 Years,10000-14999,0
+1468,26,Travel_Rarely,Research & Development,28,3,1,Laboratory Technician,1,Married,11967,No,1,13,13,13,4,No,20-29,10+ Years,10000-14999,0
+1469,23,Travel_Rarely,Research & Development,9,5,4,Research Scientist,3,Divorced,18218,Yes,1,25,3,2,4,Yes,20-29,10+ Years,15000+,1
+1470,30,Travel_Rarely,Research & Development,5,3,3,Manager,2,Single,12452,No,2,7,18,4,1,No,30-39,6-10 Years,10000-14999,0
+1471,48,Travel_Rarely,Research & Development,18,2,4,Human Resources,4,Divorced,10627,No,4,4,6,4,4,No,40-49,3-5 Years,10000-14999,0
+1472,55,Travel_Rarely,Research & Development,26,3,3,Manufacturing Director,3,Divorced,6947,Yes,1,6,3,0,2,Yes,50-60,6-10 Years,5000-9999,1
+1473,44,Travel_Rarely,Research & Development,20,1,4,Manufacturing Director,3,Divorced,8651,No,2,15,1,13,1,No,40-49,10+ Years,5000-9999,0
+1474,40,Travel_Frequently,Research & Development,9,3,3,Human Resources,3,Divorced,5144,Yes,3,13,6,7,6,Yes,40-49,10+ Years,5000-9999,1
+1475,55,Travel_Rarely,Research & Development,17,4,1,Manager,2,Single,18460,No,3,36,2,4,4,Yes,50-60,10+ Years,15000+,1
+1476,29,Travel_Rarely,Research & Development,27,1,4,Manufacturing Director,2,Divorced,10959,No,4,40,14,4,6,No,20-29,10+ Years,10000-14999,0
+1477,56,Travel_Rarely,Research & Development,17,5,4,Research Scientist,2,Married,10297,No,3,3,0,8,0,No,50-60,3-5 Years,10000-14999,0
+1478,28,Travel_Rarely,Research & Development,12,4,4,Manager,4,Divorced,8694,No,3,35,1,7,0,No,20-29,10+ Years,5000-9999,0
+1479,43,Travel_Rarely,Research & Development,7,2,4,Manager,1,Divorced,17835,No,2,16,9,15,0,No,40-49,10+ Years,15000+,0
+1480,54,Travel_Rarely,Research & Development,27,2,1,Laboratory Technician,4,Single,5346,No,3,35,15,12,6,No,50-60,10+ Years,5000-9999,0
+1481,54,Travel_Rarely,Sales,3,2,4,Manufacturing Director,2,Single,13340,No,3,5,14,0,0,Yes,50-60,3-5 Years,10000-14999,1
+1482,55,Travel_Rarely,Research & Development,10,4,2,Manufacturing Director,1,Married,2244,Yes,3,15,14,2,5,No,50-60,10+ Years,Below 5000,0
+1483,37,Travel_Frequently,Sales,2,4,1,Human Resources,1,Divorced,4625,Yes,3,28,13,11,0,Yes,30-39,10+ Years,Below 5000,1
+1484,58,Travel_Frequently,Research & Development,25,4,2,Laboratory Technician,2,Divorced,5849,No,2,35,13,6,1,No,50-60,10+ Years,5000-9999,0
+1485,51,Travel_Frequently,Research & Development,3,1,4,Laboratory Technician,2,Divorced,11597,No,3,37,5,0,3,No,50-60,10+ Years,10000-14999,0
+1486,43,Travel_Rarely,Research & Development,16,1,3,Manufacturing Director,4,Married,9737,No,4,36,13,0,5,No,40-49,10+ Years,5000-9999,0
+1487,42,Travel_Rarely,Human Resources,2,2,2,Manager,2,Single,16024,Yes,1,9,16,4,3,No,40-49,6-10 Years,15000+,0
+1488,51,Travel_Rarely,Research & Development,28,3,4,Laboratory Technician,1,Married,14000,No,4,40,17,8,1,No,50-60,10+ Years,10000-14999,0
+1489,56,Travel_Rarely,Research & Development,24,2,2,Human Resources,3,Divorced,10333,Yes,1,35,18,5,1,No,50-60,10+ Years,10000-14999,0
+1490,31,Non-Travel,Research & Development,10,5,4,Laboratory Technician,2,Single,19276,No,4,28,16,9,2,Yes,30-39,10+ Years,15000+,1
+1491,32,Travel_Rarely,Research & Development,6,1,4,Human Resources,2,Single,9310,No,1,13,15,1,5,No,30-39,10+ Years,5000-9999,0
+1492,42,Travel_Rarely,Sales,22,4,4,Laboratory Technician,4,Married,4399,No,1,3,7,10,3,No,40-49,3-5 Years,Below 5000,0
+1493,44,Travel_Rarely,Sales,26,1,3,Human Resources,4,Single,6640,Yes,1,35,6,15,0,No,40-49,10+ Years,5000-9999,0
+1494,54,Travel_Frequently,Research & Development,11,4,2,Laboratory Technician,2,Single,12391,No,1,12,11,8,1,No,50-60,10+ Years,10000-14999,0
+1495,60,Travel_Rarely,Research & Development,23,5,1,Laboratory Technician,1,Divorced,19853,No,2,17,8,15,0,No,50-60,10+ Years,15000+,0
+1496,49,Travel_Rarely,Sales,7,5,1,Research Scientist,1,Divorced,12892,No,4,32,13,5,3,Yes,40-49,10+ Years,10000-14999,1
+1497,36,Travel_Rarely,Sales,27,1,1,Human Resources,3,Single,13197,No,1,20,0,4,6,Yes,30-39,10+ Years,10000-14999,1
+1498,39,Travel_Rarely,Sales,29,4,1,Human Resources,2,Single,15050,No,4,15,9,4,5,No,30-39,10+ Years,15000+,0
+1499,44,Travel_Rarely,Human Resources,15,5,4,Human Resources,4,Married,5374,No,3,14,16,14,4,No,40-49,10+ Years,5000-9999,0
+1500,41,Travel_Rarely,Research & Development,6,2,2,Sales Executive,1,Married,14911,No,1,4,16,11,6,No,40-49,3-5 Years,10000-14999,0
+1501,32,Travel_Rarely,Research & Development,20,2,2,Laboratory Technician,3,Single,10847,Yes,4,5,16,2,6,No,30-39,3-5 Years,10000-14999,0
+1502,38,Travel_Rarely,Sales,27,4,3,Human Resources,2,Divorced,16785,No,2,37,3,13,4,No,30-39,10+ Years,15000+,0
+1503,55,Travel_Rarely,Research & Development,9,1,2,Manufacturing Director,1,Single,12960,No,4,2,16,15,1,No,50-60,0-2 Years,10000-14999,0
+1504,31,Travel_Rarely,Sales,22,5,2,Sales Executive,2,Single,15535,Yes,1,11,17,5,2,No,30-39,10+ Years,15000+,0
+1505,60,Travel_Rarely,Sales,20,1,2,Research Scientist,2,Divorced,10234,Yes,3,35,1,14,0,No,50-60,10+ Years,10000-14999,0
+1506,38,Travel_Frequently,Research & Development,12,2,3,Human Resources,1,Divorced,12503,No,4,32,7,14,1,No,30-39,10+ Years,10000-14999,0
+1507,31,Travel_Frequently,Sales,19,5,1,Human Resources,1,Married,7122,Yes,3,35,12,12,2,Yes,30-39,10+ Years,5000-9999,1
+1508,28,Travel_Rarely,Sales,20,1,2,Sales Executive,1,Married,11852,No,2,32,14,15,0,No,20-29,10+ Years,10000-14999,0
+1509,26,Travel_Rarely,Sales,3,3,3,Laboratory Technician,2,Married,7387,Yes,4,30,8,3,3,Yes,20-29,10+ Years,5000-9999,1
+1510,47,Travel_Rarely,Sales,15,4,3,Manufacturing Director,2,Married,9631,No,4,20,2,12,6,No,40-49,10+ Years,5000-9999,0
+1511,33,Travel_Rarely,Sales,2,4,4,Research Scientist,3,Divorced,9226,No,2,26,2,11,6,No,30-39,10+ Years,5000-9999,0
+1512,50,Travel_Frequently,Research & Development,21,3,3,Human Resources,4,Single,7108,No,2,26,1,9,4,Yes,50-60,10+ Years,5000-9999,1
+1513,38,Travel_Rarely,Research & Development,2,2,1,Laboratory Technician,2,Married,4110,No,2,7,0,13,2,No,30-39,6-10 Years,Below 5000,0
+1514,35,Non-Travel,Research & Development,22,5,2,Manufacturing Director,4,Married,2957,No,1,36,13,14,0,No,30-39,10+ Years,Below 5000,0
+1515,24,Travel_Rarely,Research & Development,3,4,3,Manufacturing Director,1,Divorced,9146,No,1,31,16,1,1,No,20-29,10+ Years,5000-9999,0
+1516,54,Travel_Rarely,Sales,6,3,1,Research Scientist,2,Divorced,2560,Yes,4,25,12,15,0,No,50-60,10+ Years,Below 5000,0
+1517,31,Travel_Frequently,Human Resources,15,3,3,Manager,3,Single,3312,Yes,4,1,18,12,1,No,30-39,0-2 Years,Below 5000,0
+1518,44,Travel_Frequently,Research & Development,27,2,3,Manufacturing Director,3,Single,13595,Yes,4,11,14,2,6,No,40-49,10+ Years,10000-14999,0
+1519,40,Travel_Frequently,Sales,10,2,3,Manager,4,Divorced,7374,No,3,21,13,8,4,No,40-49,10+ Years,5000-9999,0
+1520,55,Travel_Frequently,Research & Development,9,1,3,Manufacturing Director,1,Married,4651,Yes,2,16,1,10,4,No,50-60,10+ Years,Below 5000,0
+1521,42,Travel_Rarely,Sales,1,4,3,Research Scientist,4,Married,12006,Yes,4,6,6,10,0,No,40-49,6-10 Years,10000-14999,0
+1522,35,Travel_Frequently,Research & Development,16,1,1,Sales Executive,1,Married,11933,No,2,3,16,8,0,No,30-39,3-5 Years,10000-14999,0
+1523,58,Travel_Rarely,Research & Development,6,3,2,Research Scientist,3,Single,18172,No,1,36,17,5,1,No,50-60,10+ Years,15000+,0
+1524,58,Travel_Frequently,Research & Development,9,5,2,Research Scientist,4,Married,4877,No,2,37,5,9,1,No,50-60,10+ Years,Below 5000,0
+1525,33,Travel_Rarely,Research & Development,27,5,2,Sales Executive,3,Married,6083,Yes,3,31,7,9,2,Yes,30-39,10+ Years,5000-9999,1
+1526,50,Travel_Frequently,Research & Development,4,2,2,Sales Executive,3,Divorced,2745,Yes,3,10,1,13,6,No,50-60,6-10 Years,Below 5000,0
+1527,24,Travel_Rarely,Human Resources,27,5,1,Laboratory Technician,1,Married,10749,No,2,0,0,8,2,No,20-29,0-2 Years,10000-14999,0
+1528,54,Travel_Rarely,Sales,28,5,4,Manufacturing Director,4,Divorced,19325,Yes,3,24,15,3,2,No,50-60,10+ Years,15000+,0
+1529,42,Travel_Rarely,Sales,2,5,4,Laboratory Technician,4,Married,19323,No,3,23,6,10,0,No,40-49,10+ Years,15000+,0
+1530,48,Travel_Frequently,Research & Development,29,3,1,Sales Executive,3,Single,19994,No,1,16,10,4,5,No,40-49,10+ Years,15000+,0
+1531,30,Travel_Rarely,Research & Development,4,5,1,Manager,3,Married,3725,No,4,7,14,9,5,No,30-39,6-10 Years,Below 5000,0
+1532,37,Travel_Rarely,Research & Development,1,5,3,Manager,1,Married,14213,Yes,3,26,12,5,5,No,30-39,10+ Years,10000-14999,0
+1533,31,Travel_Rarely,Human Resources,19,5,3,Research Scientist,2,Divorced,11528,No,4,17,1,12,5,No,30-39,10+ Years,10000-14999,0
+1534,28,Travel_Rarely,Research & Development,26,1,3,Human Resources,2,Divorced,16162,No,2,26,13,14,2,No,20-29,10+ Years,15000+,0
+1535,29,Travel_Frequently,Research & Development,25,3,2,Research Scientist,3,Divorced,10853,No,2,21,5,8,0,No,20-29,10+ Years,10000-14999,0
+1536,36,Travel_Rarely,Research & Development,10,2,3,Research Scientist,2,Married,9187,No,3,15,8,12,5,No,30-39,10+ Years,5000-9999,0
+1537,57,Non-Travel,Research & Development,21,1,4,Human Resources,2,Married,2032,Yes,2,1,6,15,4,No,50-60,0-2 Years,Below 5000,0
+1538,26,Travel_Rarely,Human Resources,15,4,2,Manufacturing Director,2,Single,16893,Yes,1,4,17,4,3,No,20-29,3-5 Years,15000+,0
+1539,32,Travel_Rarely,Research & Development,27,3,3,Sales Executive,2,Married,16408,No,3,17,8,7,4,No,30-39,10+ Years,15000+,0
+1540,59,Travel_Frequently,Sales,22,3,2,Manager,3,Single,17160,No,3,2,3,10,0,No,50-60,0-2 Years,15000+,0
+1541,28,Travel_Frequently,Research & Development,19,4,4,Research Scientist,2,Divorced,5414,No,3,26,8,0,0,No,20-29,10+ Years,5000-9999,0
+1542,46,Travel_Rarely,Sales,16,4,3,Human Resources,2,Divorced,19540,No,2,16,3,4,3,No,40-49,10+ Years,15000+,0
+1543,21,Travel_Rarely,Sales,21,4,4,Laboratory Technician,1,Divorced,14120,No,2,15,11,9,1,No,20-29,10+ Years,10000-14999,0
+1544,24,Travel_Frequently,Sales,27,2,4,Research Scientist,3,Single,3543,No,3,5,3,0,1,No,20-29,3-5 Years,Below 5000,0
+1545,48,Travel_Rarely,Research & Development,24,5,4,Manager,4,Married,2271,No,4,6,13,9,1,No,40-49,6-10 Years,Below 5000,0
+1546,56,Non-Travel,Research & Development,22,3,3,Sales Executive,4,Divorced,7295,Yes,2,13,6,13,2,Yes,50-60,10+ Years,5000-9999,1
+1547,57,Non-Travel,Sales,4,5,1,Research Scientist,1,Married,16963,No,2,37,12,5,1,Yes,50-60,10+ Years,15000+,1
+1548,38,Travel_Frequently,Research & Development,2,5,3,Research Scientist,1,Married,13580,Yes,3,39,7,6,6,No,30-39,10+ Years,10000-14999,0
+1549,27,Travel_Rarely,Research & Development,25,4,4,Manufacturing Director,3,Divorced,14597,No,4,14,4,11,2,No,20-29,10+ Years,10000-14999,0
+1550,20,Travel_Frequently,Research & Development,13,2,3,Human Resources,4,Single,14045,No,3,32,11,13,2,No,20-29,10+ Years,10000-14999,0
+1551,41,Travel_Rarely,Sales,28,1,4,Laboratory Technician,2,Married,15603,No,2,26,12,4,1,No,40-49,10+ Years,15000+,0
+1552,36,Travel_Rarely,Research & Development,1,2,1,Laboratory Technician,1,Divorced,11937,Yes,3,28,13,0,1,No,30-39,10+ Years,10000-14999,0
+1553,26,Travel_Rarely,Research & Development,17,5,2,Sales Executive,4,Married,16830,No,3,36,17,5,3,No,20-29,10+ Years,15000+,0
+1554,44,Travel_Rarely,Sales,13,2,1,Manager,3,Married,8722,Yes,3,4,3,9,5,Yes,40-49,3-5 Years,5000-9999,1
+1555,23,Travel_Frequently,Sales,4,4,1,Sales Executive,2,Married,10201,No,4,28,17,4,3,No,20-29,10+ Years,10000-14999,0
+1556,55,Travel_Frequently,Research & Development,7,1,2,Research Scientist,3,Married,6144,Yes,3,31,6,5,2,Yes,50-60,10+ Years,5000-9999,1
+1557,25,Travel_Frequently,Human Resources,17,4,3,Research Scientist,1,Married,7606,No,2,5,14,15,3,No,20-29,3-5 Years,5000-9999,0
+1558,50,Travel_Rarely,Research & Development,9,1,2,Laboratory Technician,4,Single,8766,No,3,1,5,15,2,No,50-60,0-2 Years,5000-9999,0
+1559,38,Travel_Rarely,Research & Development,4,5,3,Manager,4,Single,19114,No,4,5,15,10,0,No,30-39,3-5 Years,15000+,0
+1560,58,Travel_Rarely,Research & Development,19,1,3,Human Resources,4,Divorced,17928,No,1,3,7,9,2,No,50-60,3-5 Years,15000+,0
+1561,46,Non-Travel,Research & Development,1,1,4,Manager,4,Single,3648,Yes,4,28,15,14,2,No,40-49,10+ Years,Below 5000,0
+1562,29,Travel_Rarely,Sales,10,1,4,Research Scientist,2,Single,4130,Yes,3,24,15,6,3,No,20-29,10+ Years,Below 5000,0
+1563,45,Travel_Frequently,Research & Development,4,2,2,Human Resources,2,Single,16392,No,1,8,2,6,5,Yes,40-49,6-10 Years,15000+,1
+1564,38,Travel_Rarely,Human Resources,9,2,1,Manager,3,Married,12588,No,3,2,16,1,0,No,30-39,0-2 Years,10000-14999,0
+1565,58,Travel_Rarely,Research & Development,13,5,2,Manager,2,Married,6366,Yes,4,25,8,14,4,Yes,50-60,10+ Years,5000-9999,1
+1566,22,Travel_Frequently,Research & Development,14,1,3,Human Resources,1,Divorced,3506,No,1,26,2,11,4,No,20-29,10+ Years,Below 5000,0
+1567,32,Travel_Rarely,Research & Development,10,3,4,Research Scientist,1,Divorced,17222,No,1,35,6,2,5,No,30-39,10+ Years,15000+,0
+1568,47,Travel_Frequently,Sales,6,5,2,Manager,4,Divorced,14363,Yes,3,31,17,11,4,No,40-49,10+ Years,10000-14999,0
+1569,39,Non-Travel,Human Resources,16,1,2,Human Resources,1,Married,13795,Yes,3,0,11,15,0,No,30-39,0-2 Years,10000-14999,0
+1570,47,Travel_Rarely,Sales,6,1,4,Manufacturing Director,3,Single,11858,Yes,4,15,18,5,1,No,40-49,10+ Years,10000-14999,0
+1571,27,Travel_Rarely,Research & Development,17,2,4,Manufacturing Director,2,Single,14616,No,3,10,15,2,0,No,20-29,6-10 Years,10000-14999,0
+1572,60,Travel_Rarely,Sales,10,5,4,Research Scientist,2,Married,6136,No,1,25,16,1,3,No,50-60,10+ Years,5000-9999,0
+1573,58,Non-Travel,Sales,18,1,3,Human Resources,2,Divorced,15478,No,2,39,14,3,6,No,50-60,10+ Years,15000+,0
+1574,20,Travel_Rarely,Research & Development,27,1,4,Manufacturing Director,1,Divorced,13161,No,2,0,0,4,2,No,20-29,0-2 Years,10000-14999,0
+1575,22,Travel_Rarely,Sales,22,5,1,Human Resources,2,Divorced,4689,Yes,4,25,1,10,2,No,20-29,10+ Years,Below 5000,0
+1576,32,Travel_Rarely,Research & Development,18,3,2,Manager,4,Married,4810,No,3,27,7,9,3,No,30-39,10+ Years,Below 5000,0
+1577,47,Travel_Frequently,Research & Development,3,5,4,Research Scientist,4,Divorced,13663,No,4,8,1,8,3,Yes,40-49,6-10 Years,10000-14999,1
+1578,44,Travel_Rarely,Sales,20,5,4,Manufacturing Director,4,Divorced,8152,Yes,2,21,18,2,6,No,40-49,10+ Years,5000-9999,0
+1579,52,Travel_Frequently,Sales,27,3,3,Manager,1,Married,2012,No,2,7,8,2,6,No,50-60,6-10 Years,Below 5000,0
+1580,57,Non-Travel,Research & Development,21,5,3,Sales Executive,2,Single,13162,No,3,26,8,5,2,No,50-60,10+ Years,10000-14999,0
+1581,25,Travel_Rarely,Research & Development,25,1,2,Sales Executive,1,Married,9999,No,1,38,12,4,6,Yes,20-29,10+ Years,5000-9999,1
+1582,51,Travel_Rarely,Research & Development,28,5,1,Research Scientist,2,Married,9219,No,3,18,5,5,6,No,50-60,10+ Years,5000-9999,0
+1583,40,Non-Travel,Research & Development,15,3,2,Manufacturing Director,3,Married,7328,Yes,2,24,14,6,6,No,40-49,10+ Years,5000-9999,0
+1584,35,Travel_Rarely,Research & Development,15,4,4,Manufacturing Director,3,Married,5621,Yes,1,37,18,10,5,No,30-39,10+ Years,5000-9999,0
+1585,40,Travel_Frequently,Research & Development,4,5,1,Manufacturing Director,1,Single,13665,No,4,20,14,15,1,Yes,40-49,10+ Years,10000-14999,1
+1586,30,Travel_Rarely,Research & Development,29,2,1,Human Resources,4,Divorced,13314,Yes,2,23,17,2,6,No,30-39,10+ Years,10000-14999,0
+1587,56,Travel_Rarely,Research & Development,27,1,1,Manager,1,Married,2652,No,4,23,6,14,1,No,50-60,10+ Years,Below 5000,0
+1588,55,Travel_Frequently,Sales,9,1,1,Manufacturing Director,4,Single,18182,No,1,18,10,12,1,No,50-60,10+ Years,15000+,0
+1589,54,Travel_Rarely,Research & Development,27,2,2,Manager,2,Divorced,10812,No,4,1,7,4,3,No,50-60,0-2 Years,10000-14999,0
+1590,38,Travel_Rarely,Research & Development,26,2,3,Research Scientist,4,Divorced,5790,No,2,13,5,7,6,No,30-39,10+ Years,5000-9999,0
+1591,39,Travel_Rarely,Research & Development,19,5,3,Manufacturing Director,4,Divorced,17659,No,3,31,7,15,2,No,30-39,10+ Years,15000+,0
+1592,37,Travel_Rarely,Research & Development,24,2,4,Research Scientist,2,Married,3645,No,4,31,1,3,5,No,30-39,10+ Years,Below 5000,0
+1593,60,Travel_Rarely,Research & Development,28,4,3,Manufacturing Director,3,Married,12435,No,2,27,18,9,2,No,50-60,10+ Years,10000-14999,0
+1594,33,Travel_Rarely,Research & Development,17,3,3,Sales Executive,2,Divorced,5688,Yes,2,38,15,1,6,No,30-39,10+ Years,5000-9999,0
+1595,34,Non-Travel,Human Resources,11,2,3,Laboratory Technician,1,Divorced,9689,Yes,1,39,6,3,2,No,30-39,10+ Years,5000-9999,0
+1596,50,Travel_Rarely,Research & Development,25,2,3,Research Scientist,1,Divorced,3379,No,2,39,9,1,6,No,50-60,10+ Years,Below 5000,0
+1597,20,Travel_Frequently,Research & Development,9,4,4,Manufacturing Director,1,Divorced,6243,Yes,3,12,11,2,5,No,20-29,10+ Years,5000-9999,0
+1598,22,Travel_Rarely,Research & Development,10,1,2,Laboratory Technician,1,Divorced,12237,Yes,3,11,16,3,0,No,20-29,10+ Years,10000-14999,0
+1599,35,Travel_Frequently,Research & Development,18,1,1,Research Scientist,1,Divorced,18330,Yes,4,7,6,3,5,Yes,30-39,6-10 Years,15000+,1
+1600,42,Travel_Rarely,Research & Development,20,5,3,Human Resources,3,Single,7611,No,4,14,7,9,0,No,40-49,10+ Years,5000-9999,0
+1601,30,Non-Travel,Research & Development,13,4,2,Manufacturing Director,3,Divorced,14516,No,4,25,6,8,4,No,30-39,10+ Years,10000-14999,0
+1602,31,Travel_Rarely,Research & Development,8,3,3,Human Resources,4,Married,15886,Yes,4,11,3,15,0,Yes,30-39,10+ Years,15000+,1
+1603,29,Travel_Rarely,Research & Development,7,3,3,Sales Executive,1,Married,15716,No,3,26,2,9,1,Yes,20-29,10+ Years,15000+,1
+1604,51,Travel_Rarely,Sales,17,4,1,Manufacturing Director,2,Married,7912,No,1,17,18,5,1,No,50-60,10+ Years,5000-9999,0
+1605,35,Travel_Rarely,Research & Development,21,3,1,Sales Executive,1,Divorced,8449,Yes,4,35,14,8,5,No,30-39,10+ Years,5000-9999,0
+1606,27,Travel_Rarely,Sales,23,1,1,Laboratory Technician,3,Married,3725,No,1,26,3,3,1,No,20-29,10+ Years,Below 5000,0
+1607,57,Travel_Rarely,Research & Development,15,3,3,Research Scientist,1,Single,17870,No,2,8,8,8,1,No,50-60,6-10 Years,15000+,0
+1608,31,Travel_Frequently,Research & Development,20,3,3,Manager,3,Divorced,11304,No,2,38,12,10,4,No,30-39,10+ Years,10000-14999,0
+1609,43,Travel_Rarely,Sales,15,4,3,Sales Executive,4,Married,9522,No,4,0,17,12,1,No,40-49,0-2 Years,5000-9999,0
+1610,47,Travel_Rarely,Sales,1,4,1,Manager,4,Single,15663,Yes,2,6,15,8,3,No,40-49,6-10 Years,15000+,0
+1611,27,Travel_Rarely,Research & Development,25,3,4,Manager,4,Single,6784,No,1,25,0,5,3,No,20-29,10+ Years,5000-9999,0
+1612,47,Travel_Frequently,Research & Development,14,2,2,Research Scientist,3,Married,11472,Yes,1,6,3,4,3,Yes,40-49,6-10 Years,10000-14999,1
+1613,55,Travel_Rarely,Research & Development,5,4,4,Laboratory Technician,1,Single,19616,No,2,6,17,2,0,No,50-60,6-10 Years,15000+,0
+1614,45,Travel_Rarely,Sales,11,5,3,Research Scientist,1,Married,12055,No,4,7,7,13,5,No,40-49,6-10 Years,10000-14999,0
+1615,27,Travel_Rarely,Research & Development,16,5,3,Manufacturing Director,2,Single,14676,No,1,15,15,14,5,No,20-29,10+ Years,10000-14999,0
+1616,47,Travel_Frequently,Research & Development,2,1,4,Sales Executive,3,Divorced,9446,Yes,1,2,10,4,2,No,40-49,0-2 Years,5000-9999,0
+1617,47,Travel_Frequently,Research & Development,8,3,3,Manager,2,Divorced,6725,No,3,9,18,14,4,No,40-49,6-10 Years,5000-9999,0
+1618,56,Travel_Rarely,Research & Development,11,2,2,Research Scientist,4,Divorced,16769,No,4,6,18,2,3,No,50-60,6-10 Years,15000+,0
+1619,60,Travel_Frequently,Research & Development,29,1,3,Research Scientist,1,Divorced,3409,No,3,20,17,4,3,No,50-60,10+ Years,Below 5000,0
+1620,55,Travel_Frequently,Sales,18,3,2,Research Scientist,3,Divorced,10205,No,2,36,18,4,1,No,50-60,10+ Years,10000-14999,0
+1621,46,Travel_Rarely,Human Resources,3,4,4,Sales Executive,2,Married,18365,No,2,30,10,1,3,No,40-49,10+ Years,15000+,0
+1622,36,Travel_Frequently,Research & Development,26,5,4,Laboratory Technician,2,Divorced,2256,No,3,22,2,13,1,No,30-39,10+ Years,Below 5000,0
+1623,28,Travel_Rarely,Research & Development,1,2,3,Research Scientist,2,Divorced,17704,No,4,26,7,15,1,No,20-29,10+ Years,15000+,0
+1624,52,Travel_Rarely,Sales,11,5,2,Sales Executive,1,Divorced,19807,No,1,21,18,13,2,No,50-60,10+ Years,15000+,0
+1625,39,Travel_Rarely,Research & Development,16,4,3,Manager,1,Divorced,4990,No,2,38,9,8,0,No,30-39,10+ Years,Below 5000,0
+1626,32,Travel_Rarely,Sales,18,3,1,Manufacturing Director,1,Single,3195,No,4,26,15,14,1,Yes,30-39,10+ Years,Below 5000,1
+1627,47,Travel_Rarely,Research & Development,16,4,1,Human Resources,3,Divorced,3244,Yes,4,3,4,6,1,Yes,40-49,3-5 Years,Below 5000,1
+1628,48,Non-Travel,Human Resources,23,4,1,Sales Executive,1,Divorced,13415,No,2,23,8,13,5,No,40-49,10+ Years,10000-14999,0
+1629,32,Travel_Rarely,Research & Development,10,5,1,Human Resources,3,Married,8766,No,2,22,7,5,2,No,30-39,10+ Years,5000-9999,0
+1630,54,Travel_Rarely,Sales,18,2,3,Research Scientist,2,Single,13662,Yes,4,18,10,4,1,No,50-60,10+ Years,10000-14999,0
+1631,25,Travel_Rarely,Sales,6,4,1,Research Scientist,2,Married,18210,No,1,2,15,14,4,Yes,20-29,0-2 Years,15000+,1
+1632,37,Non-Travel,Research & Development,19,5,2,Sales Executive,4,Divorced,19690,No,3,26,6,3,0,No,30-39,10+ Years,15000+,0
+1633,24,Travel_Rarely,Sales,4,2,4,Human Resources,1,Married,12313,No,2,2,14,7,4,Yes,20-29,0-2 Years,10000-14999,1
+1634,44,Travel_Rarely,Sales,27,3,4,Research Scientist,2,Married,4402,No,3,27,16,1,3,No,40-49,10+ Years,Below 5000,0
+1635,21,Travel_Rarely,Research & Development,13,3,1,Manager,1,Divorced,18880,Yes,4,16,5,7,0,Yes,20-29,10+ Years,15000+,1
+1636,29,Travel_Rarely,Research & Development,24,1,1,Laboratory Technician,3,Single,15275,Yes,3,30,14,0,3,No,20-29,10+ Years,15000+,0
+1637,49,Non-Travel,Sales,14,5,1,Laboratory Technician,2,Single,16915,No,1,9,7,15,5,No,40-49,6-10 Years,15000+,0
+1638,24,Non-Travel,Human Resources,3,2,3,Research Scientist,1,Married,2909,Yes,4,21,6,9,6,Yes,20-29,10+ Years,Below 5000,1
+1639,52,Travel_Rarely,Sales,10,4,4,Human Resources,2,Divorced,17806,Yes,1,29,1,0,6,No,50-60,10+ Years,15000+,0
+1640,20,Non-Travel,Human Resources,6,3,1,Manufacturing Director,2,Married,2372,No,4,20,12,2,6,No,20-29,10+ Years,Below 5000,0
+1641,37,Travel_Rarely,Research & Development,1,2,2,Research Scientist,1,Married,3344,No,1,35,5,4,1,No,30-39,10+ Years,Below 5000,0
+1642,51,Travel_Frequently,Research & Development,23,5,1,Manufacturing Director,2,Married,10515,No,4,22,4,13,2,No,50-60,10+ Years,10000-14999,0
+1643,30,Travel_Rarely,Research & Development,24,1,4,Manufacturing Director,2,Divorced,4431,No,1,37,0,5,4,No,30-39,10+ Years,Below 5000,0
+1644,40,Travel_Rarely,Research & Development,27,3,1,Human Resources,2,Divorced,12585,Yes,4,11,17,3,3,Yes,40-49,10+ Years,10000-14999,1
+1645,45,Travel_Rarely,Human Resources,14,2,4,Manufacturing Director,2,Single,17462,Yes,1,24,14,15,1,Yes,40-49,10+ Years,15000+,1
+1646,44,Travel_Frequently,Sales,8,2,1,Manager,3,Divorced,3695,No,4,19,9,6,6,No,40-49,10+ Years,Below 5000,0
+1647,41,Travel_Rarely,Human Resources,19,2,2,Human Resources,2,Married,3907,No,1,6,2,6,4,No,40-49,6-10 Years,Below 5000,0
+1648,46,Travel_Rarely,Research & Development,14,5,1,Research Scientist,4,Married,19164,Yes,2,28,4,1,4,No,40-49,10+ Years,15000+,0
+1649,32,Travel_Rarely,Research & Development,10,5,2,Manager,2,Single,3019,No,3,28,12,1,5,No,30-39,10+ Years,Below 5000,0
+1650,52,Travel_Frequently,Research & Development,17,5,2,Sales Executive,1,Divorced,13457,Yes,4,12,7,1,5,Yes,50-60,10+ Years,10000-14999,1
+1651,53,Travel_Rarely,Research & Development,9,4,1,Laboratory Technician,4,Married,3403,No,1,2,1,14,6,No,50-60,0-2 Years,Below 5000,0
+1652,60,Travel_Frequently,Sales,29,2,2,Research Scientist,3,Single,19810,Yes,2,1,8,13,3,Yes,50-60,0-2 Years,15000+,1
+1653,54,Non-Travel,Research & Development,6,3,3,Research Scientist,4,Single,10855,Yes,4,15,16,14,6,No,50-60,10+ Years,10000-14999,0
+1654,20,Travel_Rarely,Research & Development,11,5,1,Research Scientist,4,Married,7868,Yes,4,29,17,1,6,Yes,20-29,10+ Years,5000-9999,1
+1655,40,Travel_Frequently,Research & Development,25,5,1,Manager,4,Married,12839,No,4,37,12,12,1,No,40-49,10+ Years,10000-14999,0
+1656,25,Travel_Rarely,Research & Development,7,2,2,Sales Executive,1,Divorced,2010,No,3,5,0,8,2,No,20-29,3-5 Years,Below 5000,0
+1657,47,Travel_Frequently,Research & Development,17,5,2,Human Resources,1,Single,8330,No,1,6,11,13,6,Yes,40-49,6-10 Years,5000-9999,1
+1658,36,Travel_Rarely,Research & Development,28,4,1,Sales Executive,1,Married,17061,No,1,4,4,4,3,No,30-39,3-5 Years,15000+,0
+1659,24,Travel_Frequently,Sales,28,4,3,Manager,3,Single,11230,No,4,6,7,10,4,Yes,20-29,6-10 Years,10000-14999,1
+1660,50,Travel_Frequently,Sales,1,5,2,Research Scientist,1,Divorced,9464,Yes,4,33,14,7,4,No,50-60,10+ Years,5000-9999,0
+1661,24,Non-Travel,Sales,22,2,2,Laboratory Technician,1,Married,16746,No,4,31,2,4,0,No,20-29,10+ Years,15000+,0
+1662,57,Travel_Frequently,Research & Development,5,2,4,Research Scientist,4,Divorced,5003,No,2,12,5,15,6,No,50-60,10+ Years,5000-9999,0
+1663,22,Travel_Rarely,Sales,9,2,3,Human Resources,1,Single,9195,No,4,29,12,12,1,No,20-29,10+ Years,5000-9999,0
+1664,42,Travel_Rarely,Human Resources,18,1,3,Manufacturing Director,2,Divorced,15662,Yes,3,24,11,10,0,Yes,40-49,10+ Years,15000+,1
+1665,56,Travel_Frequently,Research & Development,24,5,1,Laboratory Technician,1,Divorced,15739,No,1,20,18,4,5,No,50-60,10+ Years,15000+,0
+1666,56,Travel_Rarely,Research & Development,27,2,3,Research Scientist,3,Single,17588,Yes,3,20,17,0,2,No,50-60,10+ Years,15000+,0
+1667,29,Travel_Rarely,Research & Development,21,4,1,Laboratory Technician,3,Divorced,3789,No,4,27,0,5,3,No,20-29,10+ Years,Below 5000,0
+1668,29,Non-Travel,Sales,2,3,4,Manufacturing Director,2,Single,9598,Yes,2,19,6,15,6,No,20-29,10+ Years,5000-9999,0
+1669,38,Travel_Frequently,Research & Development,29,3,3,Sales Executive,3,Married,6838,No,4,33,11,3,4,No,30-39,10+ Years,5000-9999,0
+1670,36,Travel_Frequently,Research & Development,26,2,2,Manager,3,Single,7872,No,4,4,9,14,1,No,30-39,3-5 Years,5000-9999,0
+1671,40,Travel_Rarely,Research & Development,11,3,4,Research Scientist,4,Single,13367,No,4,17,11,2,4,No,40-49,10+ Years,10000-14999,0
+1672,33,Travel_Frequently,Research & Development,27,3,1,Human Resources,2,Married,6299,No,4,38,10,15,6,No,30-39,10+ Years,5000-9999,0
+1673,28,Travel_Rarely,Human Resources,28,1,4,Sales Executive,4,Single,19357,No,4,10,3,5,5,No,20-29,6-10 Years,15000+,0
+1674,20,Travel_Frequently,Research & Development,6,4,1,Research Scientist,4,Married,9083,No,1,16,18,1,0,No,20-29,10+ Years,5000-9999,0
+1675,32,Travel_Rarely,Research & Development,26,4,4,Sales Executive,1,Married,7494,No,3,21,5,7,6,No,30-39,10+ Years,5000-9999,0
+1676,23,Travel_Frequently,Research & Development,8,1,1,Human Resources,2,Single,13317,No,2,36,8,0,0,Yes,20-29,10+ Years,10000-14999,1
+1677,20,Non-Travel,Research & Development,4,1,3,Research Scientist,1,Divorced,5129,No,4,19,9,11,3,Yes,20-29,10+ Years,5000-9999,1
+1678,59,Travel_Rarely,Sales,18,3,2,Manufacturing Director,1,Divorced,2104,Yes,2,5,4,8,1,No,50-60,3-5 Years,Below 5000,0
+1679,51,Non-Travel,Research & Development,28,5,1,Manufacturing Director,4,Married,9433,No,1,33,12,7,5,No,50-60,10+ Years,5000-9999,0
+1680,53,Travel_Rarely,Sales,11,3,4,Human Resources,3,Divorced,9689,No,3,13,8,0,1,No,50-60,10+ Years,5000-9999,0
+1681,47,Travel_Frequently,Research & Development,5,1,1,Laboratory Technician,2,Divorced,5567,No,4,22,1,9,3,No,40-49,10+ Years,5000-9999,0
+1682,50,Travel_Frequently,Research & Development,15,4,1,Human Resources,3,Single,19565,No,1,19,17,11,5,No,50-60,10+ Years,15000+,0
+1683,27,Travel_Rarely,Sales,28,3,1,Laboratory Technician,4,Married,6644,No,1,12,0,14,5,No,20-29,10+ Years,5000-9999,0
+1684,58,Travel_Frequently,Human Resources,18,5,4,Research Scientist,4,Married,16966,Yes,3,40,11,8,0,Yes,50-60,10+ Years,15000+,1
+1685,45,Travel_Frequently,Human Resources,2,3,2,Laboratory Technician,4,Single,13330,Yes,4,31,9,1,0,Yes,40-49,10+ Years,10000-14999,1
+1686,53,Travel_Rarely,Research & Development,22,2,3,Research Scientist,4,Divorced,6394,Yes,3,25,1,2,0,No,50-60,10+ Years,5000-9999,0
+1687,22,Travel_Rarely,Research & Development,11,3,2,Research Scientist,4,Married,5534,No,3,13,8,1,4,No,20-29,10+ Years,5000-9999,0
+1688,31,Travel_Frequently,Research & Development,26,1,1,Manager,4,Divorced,14388,No,2,35,1,12,2,No,30-39,10+ Years,10000-14999,0
+1689,20,Travel_Frequently,Sales,25,4,4,Research Scientist,3,Married,13319,No,2,7,13,15,6,No,20-29,6-10 Years,10000-14999,0
+1690,24,Travel_Frequently,Research & Development,13,4,2,Laboratory Technician,1,Married,8475,No,3,39,10,13,0,No,20-29,10+ Years,5000-9999,0
+1691,49,Travel_Frequently,Sales,4,1,1,Manager,3,Married,16728,Yes,2,21,10,7,2,Yes,40-49,10+ Years,15000+,1
+1692,49,Travel_Rarely,Research & Development,22,2,3,Manager,2,Married,14006,No,1,21,16,15,2,No,40-49,10+ Years,10000-14999,0
+1693,36,Travel_Frequently,Sales,7,1,3,Research Scientist,3,Divorced,18150,No,3,15,3,1,1,No,30-39,10+ Years,15000+,0
+1694,42,Travel_Rarely,Research & Development,29,3,3,Human Resources,4,Divorced,2446,No,4,26,12,9,3,No,40-49,10+ Years,Below 5000,0
+1695,34,Travel_Rarely,Human Resources,11,1,1,Human Resources,3,Divorced,2108,No,4,9,6,1,4,No,30-39,6-10 Years,Below 5000,0
+1696,56,Travel_Rarely,Sales,22,1,4,Manufacturing Director,1,Divorced,5239,No,1,24,15,15,2,No,50-60,10+ Years,5000-9999,0
+1697,40,Travel_Rarely,Research & Development,24,2,2,Manager,2,Single,7931,No,4,30,0,14,6,No,40-49,10+ Years,5000-9999,0
+1698,33,Travel_Rarely,Human Resources,4,3,3,Research Scientist,3,Married,6053,No,4,20,12,0,4,No,30-39,10+ Years,5000-9999,0
+1699,21,Travel_Rarely,Research & Development,28,5,1,Human Resources,1,Married,15746,Yes,3,26,0,6,1,Yes,20-29,10+ Years,15000+,1
+1700,30,Travel_Frequently,Research & Development,15,5,1,Research Scientist,3,Married,3245,Yes,1,16,10,11,0,No,30-39,10+ Years,Below 5000,0
+1701,58,Travel_Rarely,Research & Development,1,4,2,Research Scientist,2,Single,15839,No,3,32,5,1,5,No,50-60,10+ Years,15000+,0
+1702,57,Travel_Rarely,Research & Development,23,1,3,Manager,3,Divorced,14856,No,1,30,2,9,2,No,50-60,10+ Years,10000-14999,0
+1703,53,Travel_Rarely,Sales,3,4,1,Manufacturing Director,4,Married,7105,No,3,25,11,4,3,No,50-60,10+ Years,5000-9999,0
+1704,57,Travel_Rarely,Sales,14,2,2,Manager,3,Divorced,4922,No,3,20,4,4,5,No,50-60,10+ Years,Below 5000,0
+1705,53,Travel_Rarely,Research & Development,6,5,4,Sales Executive,1,Divorced,4513,No,2,35,8,2,1,No,50-60,10+ Years,Below 5000,0
+1706,37,Travel_Rarely,Research & Development,18,1,4,Human Resources,3,Single,4801,Yes,4,0,11,2,4,No,30-39,0-2 Years,Below 5000,0
+1707,49,Travel_Rarely,Research & Development,25,2,4,Human Resources,1,Single,15895,No,1,3,9,12,6,No,40-49,3-5 Years,15000+,0
+1708,34,Travel_Frequently,Research & Development,1,2,3,Human Resources,2,Divorced,8981,No,4,3,18,11,0,No,30-39,3-5 Years,5000-9999,0
+1709,46,Travel_Rarely,Research & Development,6,1,2,Laboratory Technician,3,Married,10221,Yes,2,25,4,2,4,No,40-49,10+ Years,10000-14999,0
+1710,53,Travel_Rarely,Research & Development,6,2,2,Research Scientist,2,Married,8038,No,1,3,4,5,3,No,50-60,3-5 Years,5000-9999,0
+1711,57,Travel_Rarely,Human Resources,21,1,1,Manager,2,Single,17082,No,2,8,8,13,2,No,50-60,6-10 Years,15000+,0
+1712,52,Travel_Frequently,Research & Development,16,1,1,Human Resources,3,Single,16648,No,4,29,16,3,3,No,50-60,10+ Years,15000+,0
+1713,43,Travel_Rarely,Research & Development,29,3,1,Sales Executive,1,Single,2364,No,3,3,9,12,4,No,40-49,3-5 Years,Below 5000,0
+1714,34,Travel_Rarely,Research & Development,5,4,2,Human Resources,2,Single,3800,No,2,4,0,2,4,No,30-39,3-5 Years,Below 5000,0
+1715,49,Travel_Rarely,Research & Development,17,2,1,Manufacturing Director,2,Single,16110,No,2,22,15,1,5,No,40-49,10+ Years,15000+,0
+1716,36,Travel_Rarely,Human Resources,10,2,2,Research Scientist,3,Single,7958,No,3,15,14,12,3,No,30-39,10+ Years,5000-9999,0
+1717,24,Travel_Rarely,Sales,28,3,2,Research Scientist,3,Single,11096,No,4,21,16,2,3,No,20-29,10+ Years,10000-14999,0
+1718,48,Travel_Rarely,Sales,21,3,4,Manager,3,Married,9436,Yes,2,36,12,3,3,No,40-49,10+ Years,5000-9999,0
+1719,23,Travel_Rarely,Research & Development,18,3,1,Laboratory Technician,3,Single,14638,No,4,7,0,5,0,No,20-29,6-10 Years,10000-14999,0
+1720,29,Travel_Rarely,Research & Development,7,5,4,Manager,3,Single,2179,Yes,3,32,7,15,6,Yes,20-29,10+ Years,Below 5000,1
+1721,36,Travel_Rarely,Research & Development,3,5,3,Human Resources,4,Married,5873,Yes,1,37,4,3,4,No,30-39,10+ Years,5000-9999,0
+1722,29,Travel_Frequently,Research & Development,13,5,3,Manufacturing Director,3,Married,19570,No,2,15,5,7,1,No,20-29,10+ Years,15000+,0
+1723,36,Travel_Frequently,Sales,15,1,3,Sales Executive,1,Divorced,17455,Yes,4,4,13,2,0,No,30-39,3-5 Years,15000+,0
+1724,39,Travel_Frequently,Research & Development,20,2,2,Manager,2,Single,19157,No,3,15,10,11,0,No,30-39,10+ Years,15000+,0
+1725,43,Non-Travel,Research & Development,19,4,2,Laboratory Technician,1,Single,14797,Yes,3,6,5,2,0,No,40-49,6-10 Years,10000-14999,0
+1726,24,Travel_Rarely,Research & Development,3,1,2,Manager,1,Single,6460,No,2,0,10,2,5,Yes,20-29,0-2 Years,5000-9999,1
+1727,53,Travel_Rarely,Research & Development,4,2,1,Research Scientist,4,Single,17316,Yes,1,8,12,7,6,No,50-60,6-10 Years,15000+,0
+1728,25,Travel_Rarely,Human Resources,5,2,4,Human Resources,3,Divorced,2352,Yes,2,17,11,3,6,No,20-29,10+ Years,Below 5000,0
+1729,21,Travel_Rarely,Sales,1,3,2,Human Resources,2,Married,7344,Yes,4,2,1,0,1,No,20-29,0-2 Years,5000-9999,0
+1730,32,Travel_Frequently,Research & Development,4,3,4,Human Resources,1,Married,6507,No,3,23,2,1,3,No,30-39,10+ Years,5000-9999,0
+1731,30,Travel_Rarely,Research & Development,12,1,4,Human Resources,3,Single,6830,No,1,27,3,12,5,No,30-39,10+ Years,5000-9999,0
+1732,42,Non-Travel,Research & Development,28,3,4,Human Resources,3,Single,13220,Yes,4,9,16,13,4,No,40-49,6-10 Years,10000-14999,0
+1733,35,Travel_Rarely,Research & Development,27,2,1,Human Resources,4,Single,2117,No,2,8,5,9,2,Yes,30-39,6-10 Years,Below 5000,1
+1734,50,Non-Travel,Sales,24,3,1,Sales Executive,4,Divorced,18865,No,3,12,6,12,5,No,50-60,10+ Years,15000+,0
+1735,30,Travel_Rarely,Sales,10,5,3,Laboratory Technician,4,Divorced,6287,No,2,34,14,12,2,Yes,30-39,10+ Years,5000-9999,1
+1736,35,Travel_Rarely,Research & Development,23,3,3,Human Resources,2,Married,6477,No,1,22,10,13,4,No,30-39,10+ Years,5000-9999,0
+1737,27,Travel_Rarely,Research & Development,25,2,4,Laboratory Technician,1,Single,8533,No,1,16,2,1,1,No,20-29,10+ Years,5000-9999,0
+1738,23,Travel_Rarely,Sales,21,1,3,Manufacturing Director,4,Single,18627,Yes,1,6,5,13,6,No,20-29,6-10 Years,15000+,0
+1739,59,Travel_Rarely,Sales,29,4,4,Human Resources,4,Single,14755,No,1,15,1,2,2,No,50-60,10+ Years,10000-14999,0
+1740,23,Travel_Rarely,Human Resources,26,3,1,Manager,4,Single,2865,No,1,39,13,5,0,Yes,20-29,10+ Years,Below 5000,1
+1741,44,Travel_Frequently,Sales,20,2,1,Human Resources,1,Divorced,13173,No,2,35,8,7,5,Yes,40-49,10+ Years,10000-14999,1
+1742,22,Travel_Rarely,Human Resources,24,4,1,Research Scientist,1,Married,7329,Yes,1,19,17,15,2,Yes,20-29,10+ Years,5000-9999,1
+1743,51,Travel_Rarely,Research & Development,25,4,2,Sales Executive,4,Married,2603,Yes,1,23,18,11,4,Yes,50-60,10+ Years,Below 5000,1
+1744,22,Travel_Rarely,Research & Development,13,5,4,Manager,4,Divorced,7756,No,3,4,11,0,6,No,20-29,3-5 Years,5000-9999,0
+1745,46,Travel_Frequently,Sales,23,4,1,Manager,3,Single,13254,No,1,5,12,8,0,No,40-49,3-5 Years,10000-14999,0
+1746,48,Travel_Rarely,Sales,14,2,4,Research Scientist,4,Married,6018,No,3,27,11,0,2,No,40-49,10+ Years,5000-9999,0
+1747,51,Travel_Rarely,Research & Development,23,2,3,Human Resources,2,Married,7192,No,3,4,11,9,6,No,50-60,3-5 Years,5000-9999,0
+1748,38,Travel_Rarely,Research & Development,5,3,3,Sales Executive,2,Divorced,4015,Yes,3,38,17,15,4,No,30-39,10+ Years,Below 5000,0
+1749,40,Travel_Rarely,Research & Development,4,3,1,Manager,4,Single,11850,No,2,37,8,1,1,No,40-49,10+ Years,10000-14999,0
+1750,24,Travel_Frequently,Sales,14,3,4,Sales Executive,1,Married,5380,No,2,1,16,2,4,No,20-29,0-2 Years,5000-9999,0
+1751,37,Travel_Rarely,Research & Development,10,4,1,Manager,3,Single,5770,No,4,38,15,6,1,No,30-39,10+ Years,5000-9999,0
+1752,47,Travel_Rarely,Research & Development,17,4,3,Human Resources,1,Married,7829,Yes,4,20,16,8,6,No,40-49,10+ Years,5000-9999,0
+1753,41,Travel_Frequently,Research & Development,10,5,1,Manufacturing Director,4,Divorced,3613,No,3,39,7,2,6,No,40-49,10+ Years,Below 5000,0
+1754,40,Travel_Rarely,Research & Development,26,3,4,Manager,2,Single,15147,No,2,36,10,7,0,No,40-49,10+ Years,15000+,0
+1755,25,Travel_Rarely,Research & Development,7,1,3,Manufacturing Director,3,Divorced,17545,Yes,1,17,1,14,4,Yes,20-29,10+ Years,15000+,1
+1756,20,Travel_Rarely,Research & Development,16,5,2,Manager,1,Married,7372,No,4,11,7,8,3,No,20-29,10+ Years,5000-9999,0
+1757,24,Non-Travel,Sales,1,1,3,Laboratory Technician,1,Divorced,12538,No,2,16,11,9,5,Yes,20-29,10+ Years,10000-14999,1
+1758,60,Travel_Rarely,Research & Development,17,4,2,Human Resources,4,Divorced,2148,Yes,1,36,0,6,3,Yes,50-60,10+ Years,Below 5000,1
+1759,31,Travel_Frequently,Sales,21,5,1,Research Scientist,3,Divorced,3754,No,1,37,12,3,3,Yes,30-39,10+ Years,Below 5000,1
+1760,45,Travel_Rarely,Research & Development,29,5,1,Manufacturing Director,2,Married,9378,No,2,14,16,3,3,No,40-49,10+ Years,5000-9999,0
+1761,53,Travel_Rarely,Research & Development,9,2,4,Research Scientist,4,Single,15591,No,4,6,13,3,5,No,50-60,6-10 Years,15000+,0
+1762,33,Travel_Rarely,Sales,6,4,2,Human Resources,3,Divorced,11371,No,2,13,13,5,3,No,30-39,10+ Years,10000-14999,0
+1763,45,Non-Travel,Research & Development,19,4,1,Research Scientist,1,Single,14779,No,4,0,15,3,1,No,40-49,0-2 Years,10000-14999,0
+1764,46,Travel_Rarely,Sales,13,5,2,Human Resources,4,Married,11795,Yes,3,37,16,4,4,No,40-49,10+ Years,10000-14999,0
+1765,28,Travel_Frequently,Research & Development,3,4,1,Research Scientist,1,Single,7692,No,2,2,5,8,6,No,20-29,0-2 Years,5000-9999,0
+1766,45,Travel_Frequently,Human Resources,7,5,3,Manufacturing Director,1,Divorced,6218,No,2,36,6,11,0,No,40-49,10+ Years,5000-9999,0
+1767,41,Travel_Rarely,Sales,22,2,1,Laboratory Technician,4,Divorced,6803,No,4,30,0,6,3,No,40-49,10+ Years,5000-9999,0
+1768,49,Travel_Rarely,Human Resources,9,5,4,Research Scientist,4,Divorced,13672,No,4,12,14,7,6,No,40-49,10+ Years,10000-14999,0
+1769,36,Travel_Rarely,Research & Development,22,4,3,Manufacturing Director,4,Divorced,5182,Yes,2,17,17,4,3,No,30-39,10+ Years,5000-9999,0
+1770,45,Travel_Rarely,Sales,5,4,4,Manager,4,Divorced,13009,No,1,16,12,4,0,No,40-49,10+ Years,10000-14999,0
+1771,55,Travel_Frequently,Sales,10,5,3,Human Resources,4,Divorced,16328,No,1,16,1,12,0,No,50-60,10+ Years,15000+,0
+1772,20,Non-Travel,Research & Development,23,5,2,Sales Executive,1,Married,4586,Yes,1,10,18,10,3,Yes,20-29,6-10 Years,Below 5000,1
+1773,27,Travel_Rarely,Research & Development,17,5,4,Sales Executive,2,Married,4648,No,3,19,14,6,1,No,20-29,10+ Years,Below 5000,0
+1774,54,Travel_Rarely,Research & Development,12,3,1,Human Resources,2,Married,9313,No,3,9,11,10,6,Yes,50-60,6-10 Years,5000-9999,1
+1775,34,Travel_Frequently,Sales,23,4,2,Laboratory Technician,4,Single,14544,No,4,28,14,12,0,No,30-39,10+ Years,10000-14999,0
+1776,41,Travel_Rarely,Sales,16,4,1,Research Scientist,1,Single,9407,Yes,3,33,17,13,4,Yes,40-49,10+ Years,5000-9999,1
+1777,33,Travel_Frequently,Research & Development,3,3,3,Laboratory Technician,2,Married,19254,No,1,16,13,11,6,No,30-39,10+ Years,15000+,0
+1778,45,Travel_Rarely,Sales,25,5,3,Sales Executive,2,Single,17234,Yes,2,12,5,7,4,No,40-49,10+ Years,15000+,0
+1779,47,Travel_Frequently,Sales,22,2,1,Manufacturing Director,2,Single,17012,Yes,3,38,11,8,6,No,40-49,10+ Years,15000+,0
+1780,42,Travel_Rarely,Sales,9,5,1,Human Resources,1,Divorced,11735,No,3,26,5,14,1,No,40-49,10+ Years,10000-14999,0
+1781,33,Travel_Rarely,Research & Development,29,5,2,Human Resources,4,Divorced,15425,Yes,1,25,8,13,5,No,30-39,10+ Years,15000+,0
+1782,43,Travel_Rarely,Human Resources,15,3,1,Laboratory Technician,4,Single,17698,Yes,3,27,3,1,2,No,40-49,10+ Years,15000+,0
+1783,21,Travel_Rarely,Research & Development,5,4,4,Manufacturing Director,4,Single,17321,Yes,4,12,16,2,1,No,20-29,10+ Years,15000+,0
+1784,45,Travel_Rarely,Human Resources,23,5,4,Laboratory Technician,3,Married,14646,Yes,2,11,1,11,3,Yes,40-49,10+ Years,10000-14999,1
+1785,33,Travel_Frequently,Research & Development,13,4,1,Research Scientist,3,Single,6893,Yes,1,27,15,11,2,No,30-39,10+ Years,5000-9999,0
+1786,26,Travel_Frequently,Research & Development,14,1,4,Manager,3,Divorced,11476,No,4,1,13,1,3,No,20-29,0-2 Years,10000-14999,0
+1787,22,Travel_Rarely,Sales,20,4,1,Manufacturing Director,1,Single,19270,Yes,1,36,7,9,4,No,20-29,10+ Years,15000+,0
+1788,42,Travel_Rarely,Research & Development,15,2,2,Manager,2,Married,6382,Yes,4,33,13,6,0,No,40-49,10+ Years,5000-9999,0
+1789,37,Travel_Rarely,Human Resources,16,2,4,Research Scientist,2,Divorced,3785,Yes,2,22,1,11,6,No,30-39,10+ Years,Below 5000,0
+1790,57,Travel_Rarely,Research & Development,23,5,4,Manager,1,Divorced,15030,No,2,28,15,1,3,Yes,50-60,10+ Years,15000+,1
+1791,54,Travel_Rarely,Research & Development,13,4,1,Sales Executive,1,Divorced,13735,No,4,34,3,11,4,No,50-60,10+ Years,10000-14999,0
+1792,34,Travel_Rarely,Research & Development,17,5,4,Manager,4,Divorced,18679,No,4,10,0,13,1,No,30-39,6-10 Years,15000+,0
+1793,44,Travel_Rarely,Sales,23,3,3,Research Scientist,4,Single,12245,No,4,32,13,14,3,No,40-49,10+ Years,10000-14999,0
+1794,56,Travel_Rarely,Research & Development,8,2,2,Manager,3,Married,4597,No,4,10,7,15,4,No,50-60,6-10 Years,Below 5000,0
+1795,47,Travel_Rarely,Research & Development,21,5,2,Human Resources,3,Single,19064,No,4,8,2,1,0,No,40-49,6-10 Years,15000+,0
+1796,29,Travel_Rarely,Research & Development,2,3,4,Laboratory Technician,1,Single,2324,Yes,4,13,4,13,6,Yes,20-29,10+ Years,Below 5000,1
+1797,58,Non-Travel,Research & Development,5,5,4,Sales Executive,3,Divorced,17160,No,2,8,5,13,3,No,50-60,6-10 Years,15000+,0
+1798,36,Travel_Rarely,Research & Development,6,4,3,Human Resources,2,Married,14614,No,4,38,7,1,5,No,30-39,10+ Years,10000-14999,0
+1799,58,Travel_Frequently,Sales,12,4,3,Human Resources,1,Divorced,2986,No,3,2,5,14,4,No,50-60,0-2 Years,Below 5000,0
+1800,41,Travel_Rarely,Research & Development,18,4,4,Research Scientist,1,Single,2760,Yes,2,28,5,11,3,No,40-49,10+ Years,Below 5000,0
+1801,45,Travel_Rarely,Sales,22,4,4,Laboratory Technician,2,Single,13885,No,1,18,3,15,0,No,40-49,10+ Years,10000-14999,0
+1802,44,Travel_Frequently,Research & Development,22,1,3,Laboratory Technician,4,Divorced,11228,Yes,2,35,6,12,6,Yes,40-49,10+ Years,10000-14999,1
+1803,36,Travel_Frequently,Research & Development,1,3,1,Manufacturing Director,4,Single,19290,Yes,1,31,18,3,3,No,30-39,10+ Years,15000+,0
+1804,32,Non-Travel,Research & Development,17,3,3,Sales Executive,2,Single,7499,No,1,6,6,0,3,No,30-39,6-10 Years,5000-9999,0
+1805,39,Travel_Rarely,Research & Development,11,4,1,Research Scientist,2,Divorced,2364,No,3,27,2,1,6,No,30-39,10+ Years,Below 5000,0
+1806,44,Travel_Rarely,Research & Development,10,1,2,Sales Executive,3,Single,10027,No,4,17,7,2,5,No,40-49,10+ Years,10000-14999,0
+1807,23,Travel_Frequently,Sales,19,4,2,Manufacturing Director,1,Married,15532,No,4,4,0,6,4,No,20-29,3-5 Years,15000+,0
+1808,29,Travel_Rarely,Research & Development,14,1,3,Manager,3,Divorced,16408,Yes,2,22,0,9,2,Yes,20-29,10+ Years,15000+,1
+1809,22,Travel_Rarely,Sales,26,4,1,Human Resources,2,Married,18105,Yes,4,21,13,0,6,No,20-29,10+ Years,15000+,0
+1810,60,Travel_Rarely,Research & Development,10,2,3,Sales Executive,3,Single,9939,Yes,3,25,5,5,3,No,50-60,10+ Years,5000-9999,0
+1811,37,Travel_Rarely,Sales,15,2,3,Human Resources,2,Single,15936,No,2,11,9,2,2,No,30-39,10+ Years,15000+,0
+1812,55,Travel_Frequently,Sales,28,5,1,Research Scientist,3,Divorced,11261,Yes,2,39,13,2,1,No,50-60,10+ Years,10000-14999,0
+1813,41,Travel_Rarely,Research & Development,19,4,3,Manager,3,Single,17863,Yes,2,18,3,3,3,No,40-49,10+ Years,15000+,0
+1814,53,Travel_Rarely,Sales,4,3,2,Research Scientist,4,Divorced,14561,No,4,0,5,12,2,No,50-60,0-2 Years,10000-14999,0
+1815,27,Travel_Rarely,Research & Development,2,5,4,Manager,2,Divorced,12447,Yes,4,2,15,3,1,Yes,20-29,0-2 Years,10000-14999,1
+1816,59,Travel_Rarely,Research & Development,9,2,4,Manager,3,Divorced,16172,No,4,26,0,6,5,No,50-60,10+ Years,15000+,0
+1817,38,Travel_Rarely,Sales,10,4,3,Human Resources,1,Divorced,13878,No,2,17,5,2,4,No,30-39,10+ Years,10000-14999,0
+1818,60,Travel_Rarely,Research & Development,28,5,1,Research Scientist,3,Divorced,14411,No,2,29,8,7,3,No,50-60,10+ Years,10000-14999,0
+1819,56,Travel_Rarely,Sales,11,4,1,Research Scientist,3,Married,7448,No,1,1,14,7,4,Yes,50-60,0-2 Years,5000-9999,1
+1820,25,Travel_Frequently,Sales,14,2,2,Sales Executive,1,Divorced,4107,No,1,4,11,10,1,Yes,20-29,3-5 Years,Below 5000,1
+1821,45,Travel_Rarely,Research & Development,7,5,1,Research Scientist,2,Married,9928,Yes,4,28,2,15,4,No,40-49,10+ Years,5000-9999,0
+1822,53,Travel_Rarely,Sales,23,2,1,Sales Executive,4,Single,17234,No,2,32,10,15,4,No,50-60,10+ Years,15000+,0
+1823,25,Travel_Frequently,Research & Development,15,1,2,Laboratory Technician,4,Divorced,18310,No,4,19,14,12,6,No,20-29,10+ Years,15000+,0
+1824,56,Travel_Frequently,Sales,22,2,3,Laboratory Technician,4,Single,15528,Yes,4,29,2,6,0,No,50-60,10+ Years,15000+,0
+1825,52,Travel_Rarely,Sales,19,4,4,Laboratory Technician,1,Divorced,15313,Yes,1,4,13,1,1,Yes,50-60,3-5 Years,15000+,1
+1826,41,Travel_Rarely,Research & Development,22,3,2,Manufacturing Director,3,Married,3559,No,3,20,1,4,4,Yes,40-49,10+ Years,Below 5000,1
+1827,40,Travel_Rarely,Research & Development,15,2,3,Research Scientist,2,Married,17167,No,4,14,3,5,2,No,40-49,10+ Years,15000+,0
+1828,25,Travel_Frequently,Sales,28,3,2,Manufacturing Director,3,Married,17343,No,3,19,18,11,1,No,20-29,10+ Years,15000+,0
+1829,25,Non-Travel,Research & Development,24,1,3,Research Scientist,4,Single,7830,No,3,7,11,15,0,No,20-29,6-10 Years,5000-9999,0
+1830,23,Travel_Frequently,Sales,8,5,2,Sales Executive,3,Divorced,9523,Yes,2,30,1,9,3,No,20-29,10+ Years,5000-9999,0
+1831,49,Travel_Rarely,Research & Development,11,5,3,Manufacturing Director,1,Single,19009,No,2,11,16,3,5,No,40-49,10+ Years,15000+,0
+1832,30,Travel_Frequently,Research & Development,29,3,2,Manufacturing Director,1,Married,17524,No,4,20,2,15,4,No,30-39,10+ Years,15000+,0
+1833,49,Travel_Rarely,Research & Development,9,5,3,Manufacturing Director,2,Single,15285,Yes,1,29,9,12,2,No,40-49,10+ Years,15000+,0
+1834,50,Travel_Rarely,Research & Development,15,2,2,Manager,2,Married,12973,No,1,26,15,9,0,No,50-60,10+ Years,10000-14999,0
+1835,43,Travel_Rarely,Research & Development,1,3,4,Sales Executive,4,Married,5006,No,4,25,8,4,1,No,40-49,10+ Years,5000-9999,0
+1836,28,Non-Travel,Human Resources,1,4,4,Laboratory Technician,2,Married,6302,No,4,32,10,13,5,No,20-29,10+ Years,5000-9999,0
+1837,22,Travel_Rarely,Research & Development,19,2,1,Sales Executive,3,Divorced,19472,Yes,1,25,14,8,5,No,20-29,10+ Years,15000+,0
+1838,50,Travel_Frequently,Human Resources,3,2,3,Manager,1,Divorced,6611,No,3,25,2,10,4,No,50-60,10+ Years,5000-9999,0
+1839,59,Travel_Rarely,Sales,10,2,2,Research Scientist,1,Married,11372,No,4,35,15,6,0,No,50-60,10+ Years,10000-14999,0
+1840,56,Travel_Rarely,Research & Development,8,4,3,Sales Executive,1,Single,16080,No,3,39,11,1,0,No,50-60,10+ Years,15000+,0
+1841,55,Travel_Rarely,Research & Development,15,1,4,Manufacturing Director,2,Single,17082,No,4,0,4,10,2,No,50-60,0-2 Years,15000+,0
+1842,43,Travel_Rarely,Research & Development,10,5,3,Laboratory Technician,1,Divorced,16641,Yes,4,14,6,0,3,Yes,40-49,10+ Years,15000+,1
+1843,50,Travel_Frequently,Research & Development,1,3,2,Laboratory Technician,1,Married,12093,No,3,0,8,1,3,No,50-60,0-2 Years,10000-14999,0
+1844,25,Travel_Rarely,Research & Development,29,1,3,Research Scientist,1,Single,10378,No,3,10,17,2,6,Yes,20-29,6-10 Years,10000-14999,1
+1845,21,Travel_Frequently,Sales,18,3,2,Sales Executive,4,Married,3597,Yes,1,1,7,10,3,Yes,20-29,0-2 Years,Below 5000,1
+1846,39,Travel_Frequently,Sales,2,5,4,Manager,4,Single,13600,No,4,0,11,1,6,No,30-39,0-2 Years,10000-14999,0
+1847,47,Non-Travel,Research & Development,19,4,4,Research Scientist,2,Divorced,5747,No,2,30,1,10,5,No,40-49,10+ Years,5000-9999,0
+1848,30,Travel_Rarely,Research & Development,13,2,4,Sales Executive,1,Married,15879,No,2,15,9,2,5,No,30-39,10+ Years,15000+,0
+1849,23,Travel_Rarely,Human Resources,22,2,1,Human Resources,2,Married,15017,Yes,4,21,18,9,1,No,20-29,10+ Years,15000+,0
+1850,34,Travel_Rarely,Research & Development,1,4,4,Laboratory Technician,1,Single,9432,No,4,17,8,14,5,No,30-39,10+ Years,5000-9999,0
+1851,25,Non-Travel,Human Resources,2,1,3,Manager,1,Single,6725,No,4,16,7,10,5,Yes,20-29,10+ Years,5000-9999,1
+1852,49,Non-Travel,Research & Development,29,1,1,Manufacturing Director,1,Single,12437,No,3,29,0,10,0,No,40-49,10+ Years,10000-14999,0
+1853,57,Travel_Rarely,Sales,16,3,4,Manager,2,Married,15269,No,2,9,5,14,1,No,50-60,6-10 Years,15000+,0
+1854,21,Travel_Frequently,Sales,15,4,3,Manufacturing Director,2,Divorced,15092,No,2,34,11,11,0,No,20-29,10+ Years,15000+,0
+1855,34,Travel_Rarely,Research & Development,13,1,3,Manager,1,Divorced,9002,Yes,2,20,18,13,2,Yes,30-39,10+ Years,5000-9999,1
+1856,30,Travel_Rarely,Research & Development,16,4,3,Laboratory Technician,3,Single,8131,No,4,15,16,11,6,No,30-39,10+ Years,5000-9999,0
+1857,27,Travel_Rarely,Sales,17,5,2,Manufacturing Director,2,Divorced,15261,No,3,5,1,15,6,No,20-29,3-5 Years,15000+,0
+1858,45,Travel_Frequently,Research & Development,21,2,1,Sales Executive,4,Single,14612,No,4,2,10,8,2,Yes,40-49,0-2 Years,10000-14999,1
+1859,24,Travel_Rarely,Human Resources,29,2,3,Manufacturing Director,2,Divorced,6537,Yes,1,40,17,3,6,No,20-29,10+ Years,5000-9999,0
+1860,25,Travel_Frequently,Research & Development,29,2,2,Research Scientist,1,Married,15091,No,1,20,10,11,1,No,20-29,10+ Years,15000+,0
+1861,45,Travel_Frequently,Research & Development,7,4,4,Sales Executive,3,Single,4335,No,2,12,17,8,1,No,40-49,10+ Years,Below 5000,0
+1862,23,Travel_Frequently,Research & Development,24,4,3,Research Scientist,1,Divorced,6321,No,4,17,7,10,5,No,20-29,10+ Years,5000-9999,0
+1863,38,Travel_Rarely,Sales,26,3,2,Manager,4,Married,15254,Yes,1,23,14,2,6,No,30-39,10+ Years,15000+,0
+1864,39,Travel_Rarely,Research & Development,17,2,3,Sales Executive,2,Divorced,2559,Yes,1,26,8,11,2,No,30-39,10+ Years,Below 5000,0
+1865,52,Travel_Rarely,Research & Development,7,3,1,Manager,2,Married,2713,No,4,3,14,0,4,No,50-60,3-5 Years,Below 5000,0
+1866,39,Travel_Rarely,Sales,13,2,1,Human Resources,1,Married,6593,Yes,3,21,6,10,3,Yes,30-39,10+ Years,5000-9999,1
+1867,31,Travel_Rarely,Research & Development,5,3,4,Manager,1,Divorced,17184,No,4,23,12,4,5,Yes,30-39,10+ Years,15000+,1
+1868,20,Non-Travel,Research & Development,26,3,3,Manager,4,Divorced,17261,Yes,4,39,12,9,3,No,20-29,10+ Years,15000+,0
+1869,45,Travel_Rarely,Research & Development,17,5,2,Research Scientist,3,Married,2256,No,3,9,0,9,2,No,40-49,6-10 Years,Below 5000,0
+1870,33,Travel_Rarely,Research & Development,3,3,4,Manufacturing Director,4,Married,16574,No,2,1,3,13,6,No,30-39,0-2 Years,15000+,0
+1871,57,Travel_Rarely,Sales,7,4,3,Human Resources,3,Married,2037,No,2,39,3,1,6,No,50-60,10+ Years,Below 5000,0
+1872,56,Travel_Rarely,Research & Development,26,3,4,Manager,2,Single,12264,No,2,5,3,3,3,No,50-60,3-5 Years,10000-14999,0
+1873,30,Travel_Rarely,Research & Development,17,2,2,Manager,3,Married,14697,No,3,17,12,1,4,No,30-39,10+ Years,10000-14999,0
+1874,55,Travel_Rarely,Research & Development,7,3,4,Human Resources,3,Single,10652,Yes,1,16,1,1,6,No,50-60,10+ Years,10000-14999,0
+1875,32,Non-Travel,Sales,21,1,4,Human Resources,2,Married,17930,Yes,3,37,14,12,4,No,30-39,10+ Years,15000+,0
+1876,22,Travel_Rarely,Research & Development,1,2,4,Sales Executive,2,Single,3832,No,4,22,3,2,0,No,20-29,10+ Years,Below 5000,0
+1877,52,Non-Travel,Research & Development,17,1,3,Research Scientist,2,Married,17517,No,3,29,5,4,1,No,50-60,10+ Years,15000+,0
+1878,25,Travel_Frequently,Sales,17,2,2,Human Resources,4,Married,7167,No,1,20,2,3,3,No,20-29,10+ Years,5000-9999,0
+1879,29,Travel_Rarely,Sales,11,4,1,Human Resources,2,Married,2432,No,1,9,6,1,6,No,20-29,6-10 Years,Below 5000,0
+1880,24,Non-Travel,Research & Development,25,4,3,Laboratory Technician,1,Divorced,6151,No,4,12,5,14,4,No,20-29,10+ Years,5000-9999,0
+1881,42,Travel_Rarely,Research & Development,27,4,1,Manufacturing Director,2,Divorced,16912,No,2,11,2,10,6,No,40-49,10+ Years,15000+,0
+1882,29,Travel_Frequently,Research & Development,29,1,1,Human Resources,2,Married,8411,Yes,1,8,3,13,1,Yes,20-29,6-10 Years,5000-9999,1
+1883,21,Travel_Rarely,Research & Development,3,5,3,Research Scientist,2,Single,2256,No,1,3,9,13,1,No,20-29,3-5 Years,Below 5000,0
+1884,32,Travel_Frequently,Research & Development,15,2,3,Manufacturing Director,3,Single,2671,No,1,38,8,15,0,No,30-39,10+ Years,Below 5000,0
+1885,59,Travel_Frequently,Research & Development,29,4,2,Manufacturing Director,4,Married,2489,No,4,23,5,15,1,No,50-60,10+ Years,Below 5000,0
+1886,21,Travel_Frequently,Sales,21,2,2,Manager,2,Divorced,8889,No,1,33,10,9,1,No,20-29,10+ Years,5000-9999,0
+1887,39,Travel_Frequently,Research & Development,11,1,4,Manager,4,Single,13906,No,2,38,6,1,5,No,30-39,10+ Years,10000-14999,0
+1888,20,Travel_Rarely,Sales,26,5,1,Manager,1,Divorced,14603,No,4,40,17,13,2,Yes,20-29,10+ Years,10000-14999,1
+1889,56,Travel_Rarely,Research & Development,28,1,2,Manager,1,Single,4460,No,2,4,3,5,6,No,50-60,3-5 Years,Below 5000,0
+1890,28,Travel_Rarely,Sales,16,2,4,Laboratory Technician,2,Married,6529,Yes,1,14,4,6,0,No,20-29,10+ Years,5000-9999,0
+1891,36,Travel_Rarely,Sales,25,5,2,Human Resources,1,Divorced,3975,Yes,1,3,3,11,0,No,30-39,3-5 Years,Below 5000,0
+1892,28,Travel_Frequently,Research & Development,22,5,3,Manager,4,Single,5216,No,2,38,3,9,3,No,20-29,10+ Years,5000-9999,0
+1893,30,Travel_Rarely,Sales,28,1,2,Sales Executive,3,Married,16267,No,4,7,12,5,1,Yes,30-39,6-10 Years,15000+,1
+1894,34,Non-Travel,Research & Development,9,4,1,Manager,2,Married,11581,No,4,23,15,6,3,No,30-39,10+ Years,10000-14999,0
+1895,43,Travel_Rarely,Sales,24,2,2,Human Resources,1,Married,6515,Yes,2,27,13,0,5,Yes,40-49,10+ Years,5000-9999,1
+1896,57,Travel_Frequently,Research & Development,24,3,1,Manager,4,Divorced,14048,Yes,1,26,10,5,4,No,50-60,10+ Years,10000-14999,0
+1897,54,Travel_Rarely,Research & Development,1,3,3,Laboratory Technician,4,Divorced,11776,No,3,0,1,10,1,No,50-60,0-2 Years,10000-14999,0
+1898,49,Travel_Frequently,Sales,29,1,1,Research Scientist,1,Married,4963,No,2,33,13,2,4,No,40-49,10+ Years,Below 5000,0
+1899,50,Non-Travel,Sales,25,2,2,Research Scientist,4,Divorced,8786,No,2,16,6,0,2,No,50-60,10+ Years,5000-9999,0
+1900,24,Travel_Rarely,Research & Development,22,2,4,Human Resources,4,Single,15866,No,2,36,10,7,5,No,20-29,10+ Years,15000+,0
+1901,33,Travel_Rarely,Research & Development,16,1,3,Research Scientist,2,Married,8200,Yes,1,37,3,3,1,No,30-39,10+ Years,5000-9999,0
+1902,30,Travel_Frequently,Research & Development,9,2,2,Research Scientist,4,Married,19360,No,4,25,6,15,3,No,30-39,10+ Years,15000+,0
+1903,28,Travel_Rarely,Research & Development,19,4,3,Sales Executive,1,Divorced,9345,No,1,23,15,9,3,Yes,20-29,10+ Years,5000-9999,1
+1904,53,Travel_Rarely,Research & Development,12,1,3,Human Resources,2,Married,2045,Yes,2,38,5,7,1,No,50-60,10+ Years,Below 5000,0
+1905,31,Travel_Rarely,Sales,19,4,2,Human Resources,1,Single,3193,No,1,20,5,9,6,No,30-39,10+ Years,Below 5000,0
+1906,54,Travel_Rarely,Research & Development,22,2,2,Research Scientist,3,Divorced,6512,Yes,1,29,1,13,3,No,50-60,10+ Years,5000-9999,0
+1907,54,Travel_Rarely,Human Resources,9,1,4,Research Scientist,1,Divorced,18630,Yes,2,12,7,10,6,No,50-60,10+ Years,15000+,0
+1908,20,Travel_Rarely,Research & Development,7,2,3,Research Scientist,1,Married,10983,Yes,1,36,6,3,1,No,20-29,10+ Years,10000-14999,0
+1909,59,Travel_Rarely,Research & Development,14,1,3,Manufacturing Director,2,Married,2636,Yes,3,2,13,3,0,No,50-60,0-2 Years,Below 5000,0
+1910,41,Travel_Rarely,Research & Development,29,2,2,Laboratory Technician,4,Married,5775,No,1,31,8,11,3,No,40-49,10+ Years,5000-9999,0
+1911,48,Non-Travel,Research & Development,19,4,1,Manager,1,Divorced,4421,No,1,34,14,13,6,No,40-49,10+ Years,Below 5000,0
+1912,27,Travel_Rarely,Research & Development,19,4,2,Laboratory Technician,2,Married,15025,No,4,18,17,9,1,No,20-29,10+ Years,15000+,0
+1913,30,Non-Travel,Research & Development,2,2,3,Human Resources,3,Single,11280,No,4,13,11,3,1,No,30-39,10+ Years,10000-14999,0
+1914,60,Travel_Rarely,Human Resources,9,1,2,Sales Executive,2,Married,6183,Yes,2,21,18,5,6,No,50-60,10+ Years,5000-9999,0
+1915,56,Travel_Rarely,Sales,13,3,4,Manager,2,Married,13351,Yes,2,16,12,13,3,No,50-60,10+ Years,10000-14999,0
+1916,33,Travel_Rarely,Sales,15,4,1,Sales Executive,4,Divorced,19096,No,4,3,6,8,0,No,30-39,3-5 Years,15000+,0
+1917,49,Travel_Rarely,Research & Development,3,4,2,Manufacturing Director,1,Married,7323,No,3,39,9,4,3,No,40-49,10+ Years,5000-9999,0
+1918,54,Travel_Rarely,Research & Development,11,3,4,Human Resources,3,Divorced,14888,Yes,1,18,9,15,1,Yes,50-60,10+ Years,10000-14999,1
+1919,40,Travel_Rarely,Sales,21,2,3,Manufacturing Director,2,Married,5644,No,3,36,1,11,0,No,40-49,10+ Years,5000-9999,0
+1920,56,Travel_Rarely,Sales,14,1,2,Human Resources,1,Single,18142,No,3,1,13,12,4,No,50-60,0-2 Years,15000+,0
+1921,24,Travel_Rarely,Sales,25,2,3,Sales Executive,1,Single,9773,No,4,14,12,9,2,No,20-29,10+ Years,5000-9999,0
+1922,38,Travel_Frequently,Sales,8,5,4,Sales Executive,2,Divorced,12778,No,2,1,5,13,3,No,30-39,0-2 Years,10000-14999,0
+1923,33,Travel_Rarely,Research & Development,18,4,3,Sales Executive,1,Divorced,14501,Yes,1,10,8,14,5,Yes,30-39,6-10 Years,10000-14999,1
+1924,45,Travel_Rarely,Research & Development,19,5,4,Human Resources,2,Married,16409,No,2,22,12,7,1,No,40-49,10+ Years,15000+,0
+1925,23,Travel_Frequently,Research & Development,16,4,4,Research Scientist,2,Married,4108,Yes,3,9,8,7,0,No,20-29,6-10 Years,Below 5000,0
+1926,44,Travel_Rarely,Research & Development,2,4,4,Sales Executive,2,Single,5614,No,3,2,12,3,6,No,40-49,0-2 Years,5000-9999,0
+1927,44,Travel_Rarely,Sales,8,5,2,Manufacturing Director,3,Married,12251,Yes,2,4,4,14,6,Yes,40-49,3-5 Years,10000-14999,1
+1928,37,Non-Travel,Sales,22,5,3,Manager,2,Single,13678,No,2,2,13,10,6,No,30-39,0-2 Years,10000-14999,0
+1929,59,Travel_Rarely,Research & Development,6,2,3,Human Resources,4,Divorced,16367,Yes,4,37,4,9,0,No,50-60,10+ Years,15000+,0
+1930,27,Travel_Frequently,Human Resources,12,5,1,Manufacturing Director,1,Married,6332,No,2,12,8,8,4,No,20-29,10+ Years,5000-9999,0
+1931,58,Non-Travel,Research & Development,15,2,1,Laboratory Technician,3,Divorced,14002,No,2,18,7,8,3,No,50-60,10+ Years,10000-14999,0
+1932,59,Travel_Rarely,Sales,25,2,1,Laboratory Technician,1,Married,17700,No,4,39,6,4,5,No,50-60,10+ Years,15000+,0
+1933,33,Travel_Rarely,Research & Development,8,2,1,Manager,3,Single,15769,No,2,34,7,5,6,No,30-39,10+ Years,15000+,0
+1934,51,Travel_Rarely,Research & Development,4,4,3,Research Scientist,4,Divorced,8963,No,3,23,2,4,0,No,50-60,10+ Years,5000-9999,0
+1935,57,Travel_Rarely,Research & Development,15,4,4,Sales Executive,3,Divorced,9838,No,2,23,14,2,6,No,50-60,10+ Years,5000-9999,0
+1936,52,Travel_Rarely,Research & Development,28,5,4,Human Resources,3,Married,14399,No,1,16,7,10,4,No,50-60,10+ Years,10000-14999,0
+1937,42,Travel_Frequently,Research & Development,20,4,2,Manufacturing Director,3,Divorced,14243,No,3,39,0,7,1,No,40-49,10+ Years,10000-14999,0
+1938,34,Travel_Rarely,Research & Development,25,5,4,Sales Executive,1,Single,3845,No,4,9,6,8,6,No,30-39,6-10 Years,Below 5000,0
+1939,52,Travel_Rarely,Sales,17,4,3,Manufacturing Director,2,Divorced,15942,No,3,1,18,14,4,No,50-60,0-2 Years,15000+,0
+1940,44,Non-Travel,Sales,13,1,3,Human Resources,1,Divorced,18766,No,4,22,1,3,3,No,40-49,10+ Years,15000+,0
+1941,36,Travel_Frequently,Sales,18,1,3,Laboratory Technician,2,Married,6112,No,1,5,13,8,6,No,30-39,3-5 Years,5000-9999,0
+1942,52,Travel_Rarely,Research & Development,2,5,2,Sales Executive,1,Divorced,14780,No,1,1,17,8,4,No,50-60,0-2 Years,10000-14999,0
+1943,21,Travel_Rarely,Research & Development,13,4,1,Manager,4,Married,17690,No,3,20,14,6,0,No,20-29,10+ Years,15000+,0
+1944,33,Travel_Rarely,Research & Development,13,4,4,Research Scientist,4,Married,12088,No,2,34,13,15,0,No,30-39,10+ Years,10000-14999,0
+1945,59,Travel_Rarely,Sales,22,2,3,Manager,3,Divorced,3509,Yes,3,28,18,7,2,No,50-60,10+ Years,Below 5000,0
+1946,59,Travel_Rarely,Human Resources,15,3,3,Research Scientist,4,Single,14404,No,3,6,18,14,4,No,50-60,6-10 Years,10000-14999,0
+1947,58,Travel_Rarely,Human Resources,20,5,1,Manufacturing Director,3,Married,3578,No,1,28,16,2,1,No,50-60,10+ Years,Below 5000,0
+1948,25,Travel_Frequently,Research & Development,29,3,3,Sales Executive,2,Divorced,19263,No,4,36,18,14,6,No,20-29,10+ Years,15000+,0
+1949,25,Travel_Rarely,Human Resources,27,3,4,Sales Executive,4,Married,16106,No,3,22,15,4,5,Yes,20-29,10+ Years,15000+,1
+1950,22,Travel_Rarely,Research & Development,10,5,2,Research Scientist,2,Single,11840,Yes,2,32,18,2,5,No,20-29,10+ Years,10000-14999,0
+1951,26,Travel_Rarely,Human Resources,29,4,3,Laboratory Technician,1,Single,14931,No,1,7,0,6,3,No,20-29,6-10 Years,10000-14999,0
+1952,27,Travel_Rarely,Sales,3,5,4,Human Resources,2,Married,3359,No,3,11,18,5,2,No,20-29,10+ Years,Below 5000,0
+1953,34,Travel_Frequently,Research & Development,19,3,3,Manager,1,Single,6242,No,3,9,6,10,4,No,30-39,6-10 Years,5000-9999,0
+1954,48,Travel_Frequently,Sales,3,4,1,Manufacturing Director,2,Divorced,18464,Yes,2,14,10,2,1,No,40-49,10+ Years,15000+,0
+1955,52,Travel_Frequently,Sales,22,1,3,Manager,2,Divorced,4709,No,3,23,4,8,2,No,50-60,10+ Years,Below 5000,0
+1956,49,Travel_Rarely,Sales,14,5,3,Manager,4,Married,14791,No,3,25,16,11,0,No,40-49,10+ Years,10000-14999,0
+1957,58,Travel_Rarely,Research & Development,8,5,2,Manufacturing Director,2,Single,19051,Yes,3,38,10,0,3,No,50-60,10+ Years,15000+,0
+1958,46,Travel_Rarely,Research & Development,27,4,1,Manufacturing Director,4,Divorced,5499,No,3,2,7,9,6,No,40-49,0-2 Years,5000-9999,0
+1959,55,Travel_Rarely,Research & Development,23,1,1,Sales Executive,4,Divorced,13690,Yes,2,1,9,2,6,Yes,50-60,0-2 Years,10000-14999,1
+1960,48,Travel_Rarely,Sales,4,1,2,Manager,3,Divorced,10080,No,3,5,11,14,6,No,40-49,3-5 Years,10000-14999,0
+1961,57,Travel_Frequently,Research & Development,27,4,3,Human Resources,3,Married,3189,Yes,3,20,9,14,4,No,50-60,10+ Years,Below 5000,0
+1962,52,Travel_Rarely,Research & Development,28,2,4,Human Resources,1,Married,15908,Yes,3,8,12,14,5,No,50-60,6-10 Years,15000+,0
+1963,56,Travel_Rarely,Research & Development,20,5,1,Research Scientist,2,Divorced,14751,No,1,9,17,10,1,No,50-60,6-10 Years,10000-14999,0
+1964,46,Travel_Rarely,Research & Development,11,5,1,Manufacturing Director,1,Divorced,16714,Yes,2,35,9,14,6,No,40-49,10+ Years,15000+,0
+1965,52,Travel_Rarely,Sales,26,3,3,Sales Executive,2,Single,3025,Yes,1,2,18,9,6,Yes,50-60,0-2 Years,Below 5000,1
+1966,23,Travel_Rarely,Research & Development,11,4,3,Human Resources,3,Single,2071,No,1,40,16,10,0,No,20-29,10+ Years,Below 5000,0
+1967,41,Non-Travel,Human Resources,27,3,1,Laboratory Technician,3,Single,7546,No,2,23,15,6,2,No,40-49,10+ Years,5000-9999,0
+1968,21,Travel_Frequently,Sales,11,3,3,Sales Executive,2,Married,4685,No,1,21,4,2,6,No,20-29,10+ Years,Below 5000,0
+1969,29,Non-Travel,Research & Development,2,1,4,Sales Executive,2,Divorced,11385,No,1,13,2,13,3,No,20-29,10+ Years,10000-14999,0
+1970,24,Travel_Rarely,Research & Development,17,5,1,Human Resources,3,Married,12576,No,1,26,14,2,2,No,20-29,10+ Years,10000-14999,0
+1971,29,Travel_Rarely,Research & Development,9,3,4,Laboratory Technician,3,Divorced,4022,No,2,32,1,1,5,No,20-29,10+ Years,Below 5000,0
+1972,52,Travel_Rarely,Sales,28,1,4,Research Scientist,1,Single,17831,Yes,3,21,12,8,2,No,50-60,10+ Years,15000+,0
+1973,57,Travel_Rarely,Sales,28,4,3,Human Resources,3,Single,14940,Yes,4,28,7,10,1,No,50-60,10+ Years,10000-14999,0
+1974,32,Travel_Frequently,Sales,2,3,4,Laboratory Technician,2,Single,19682,No,4,18,16,3,0,No,30-39,10+ Years,15000+,0
+1975,50,Travel_Rarely,Research & Development,29,5,3,Sales Executive,1,Single,6102,No,2,18,3,9,4,No,50-60,10+ Years,5000-9999,0
+1976,55,Travel_Rarely,Research & Development,24,3,2,Laboratory Technician,2,Divorced,19288,No,4,5,18,12,1,No,50-60,3-5 Years,15000+,0
+1977,43,Travel_Rarely,Sales,15,4,3,Sales Executive,4,Single,5026,No,2,18,8,5,5,No,40-49,10+ Years,5000-9999,0
+1978,34,Travel_Rarely,Human Resources,16,3,4,Human Resources,1,Divorced,8709,No,2,12,14,1,3,No,30-39,10+ Years,5000-9999,0
+1979,48,Travel_Frequently,Research & Development,25,5,2,Manufacturing Director,2,Divorced,7969,Yes,4,25,8,8,5,Yes,40-49,10+ Years,5000-9999,1
+1980,27,Travel_Rarely,Sales,4,1,3,Human Resources,3,Married,4620,Yes,1,21,8,14,5,No,20-29,10+ Years,Below 5000,0
+1981,24,Travel_Rarely,Research & Development,8,5,4,Manager,4,Single,4646,No,3,20,13,6,2,No,20-29,10+ Years,Below 5000,0
+1982,48,Travel_Rarely,Research & Development,9,1,1,Manager,2,Single,6865,No,4,35,15,9,3,No,40-49,10+ Years,5000-9999,0
+1983,23,Travel_Rarely,Sales,26,2,1,Manager,1,Married,4289,No,4,1,16,4,1,No,20-29,0-2 Years,Below 5000,0
+1984,31,Travel_Frequently,Sales,26,5,3,Human Resources,2,Divorced,9370,Yes,4,29,12,6,5,No,30-39,10+ Years,5000-9999,0
+1985,21,Travel_Frequently,Research & Development,5,5,3,Research Scientist,4,Single,15854,No,4,26,8,13,1,No,20-29,10+ Years,15000+,0
+1986,46,Non-Travel,Research & Development,16,4,1,Human Resources,1,Divorced,11677,No,2,6,14,3,6,No,40-49,6-10 Years,10000-14999,0
+1987,50,Travel_Frequently,Research & Development,13,3,4,Manufacturing Director,4,Married,13343,Yes,2,19,6,12,6,Yes,50-60,10+ Years,10000-14999,1
+1988,55,Travel_Rarely,Research & Development,7,1,4,Laboratory Technician,2,Divorced,19824,No,3,30,0,15,6,No,50-60,10+ Years,15000+,0
+1989,55,Travel_Frequently,Sales,26,1,4,Human Resources,3,Single,2765,No,3,22,0,15,4,No,50-60,10+ Years,Below 5000,0
+1990,45,Travel_Rarely,Sales,20,4,3,Human Resources,3,Divorced,14671,No,4,12,4,9,2,No,40-49,10+ Years,10000-14999,0
+1991,46,Travel_Rarely,Research & Development,17,4,2,Sales Executive,2,Divorced,18158,No,4,16,8,12,1,No,40-49,10+ Years,15000+,0
+1992,24,Travel_Frequently,Sales,3,3,2,Sales Executive,2,Single,6092,Yes,4,3,11,14,6,No,20-29,3-5 Years,5000-9999,0
+1993,39,Travel_Rarely,Sales,5,3,2,Sales Executive,2,Single,14975,No,3,13,5,6,6,No,30-39,10+ Years,10000-14999,0
+1994,30,Non-Travel,Research & Development,19,5,2,Human Resources,1,Divorced,11341,Yes,4,19,12,1,3,No,30-39,10+ Years,10000-14999,0
+1995,29,Travel_Rarely,Human Resources,12,2,2,Research Scientist,4,Divorced,14334,No,1,12,7,6,5,Yes,20-29,10+ Years,10000-14999,1
+1996,59,Travel_Rarely,Research & Development,29,3,3,Laboratory Technician,4,Married,18077,No,3,2,14,14,6,No,50-60,0-2 Years,15000+,0
+1997,57,Travel_Frequently,Research & Development,27,4,3,Laboratory Technician,4,Single,17835,No,1,25,5,3,4,No,50-60,10+ Years,15000+,0
+1998,25,Travel_Frequently,Sales,7,3,2,Manufacturing Director,2,Divorced,4666,No,4,25,5,3,3,No,20-29,10+ Years,Below 5000,0
+1999,27,Travel_Rarely,Human Resources,28,1,3,Research Scientist,4,Single,7968,No,2,17,3,0,2,No,20-29,10+ Years,5000-9999,0
+2000,42,Travel_Rarely,Sales,9,2,3,Research Scientist,2,Married,9641,No,1,31,10,11,4,No,40-49,10+ Years,5000-9999,0
